@@ -740,7 +740,7 @@ Consider the operators' requirement for digital forensics from the network or en
 Protocols such as QUIC {{?RFC9000}}, TLS 1.3 {{?RFC9846}}, Encrypted Client
 Hello {{?RFC9849}}, and DNS over HTTPS (DoH) {{?RFC8484}} protect information
 that might otherwise be exposed to passive observation. These protections
-support the objective in BCP 188 {{?RFC7258}} of mitigating pervasive
+support the objective in {{?BCP88}} of mitigating pervasive
 monitoring, which is an attack. Operational guidance should not require
 weakening those protections or restoring passive access to protected
 information.
