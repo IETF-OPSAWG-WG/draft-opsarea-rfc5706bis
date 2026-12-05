@@ -457,7 +457,7 @@ For example:
 
 - Add an "Operational Considerations Checklist" appendix ({{sec-checklist}}) with questions to help authors and WGs identify relevant topics
 
-- Encourage authors to use an "Operational Considerations" section when it is useful for documenting relevant operational and management analysis, without requiring a particular section or boilerplate.
+- Encourage authors to use an "Operational Considerations" section when it is useful for documenting relevant operational and management analysis, without requiring a particular boilerplate.
 
 - Update the operational and manageability-related technologies to reflect over 15 years of advancements
 
