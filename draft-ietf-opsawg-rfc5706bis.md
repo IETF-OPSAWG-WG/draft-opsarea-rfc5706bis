@@ -102,9 +102,7 @@ contributor:
    updates RFC 2360 to obsolete mandatory MIB creation. Authors are encouraged
    to consider operational and management aspects when designing New Protocols
    and Protocol Extensions and to include an "Operational Considerations"
-   section when it would usefully document that analysis. This document does
-   not require such a section or a statement that there are no new
-   considerations.
+   section when it would usefully document that analysis.
 
 --- middle
 
@@ -128,8 +126,6 @@ contributor:
    with new operational and management considerations. Authors are encouraged
    to include an "Operational Considerations" section when it provides a
    useful place to document relevant operational and management aspects.
-   Neither this document nor the recommendation to use such a section requires
-   a dedicated section or a statement that there are no new considerations.
 
    Additionally, this document updates {{Section 2.14 of RFC2360@BCP22}} on "Guide for Internet Standards Writers"
    to obsolete references to mandatory MIBs and instead focus on documenting holistic manageability and operational
@@ -204,15 +200,12 @@ contributor:
    they do not have. They can identify assumptions, limitations, and
    uncertainties that are reasonably foreseeable for the intended
    environment. A dedicated "Operational Considerations" section is one
-   optional way to record useful findings; it is not a condition of
-   publication.
+   optional way to record useful findings.
 
    Protocol Designers are encouraged to consider which operational and
    management needs are relevant to their protocol and how those needs could
    be addressed. Where useful, they can identify management protocols or
-   Data Models, whether standardized or otherwise. This guidance does not
-   establish an Operational Considerations section as a requirement
-   equivalent to the required Security Considerations section.
+   Data Models, whether standardized or otherwise.
 
    A protocol specification should not be held up waiting for operations and
    management solutions or supporting tooling to be developed. This is
@@ -382,11 +375,7 @@ contributor:
    of a New Protocol or Protocol Extension. A dedicated "Operational
    Considerations" section can be useful when it provides a clear place to
    summarize relevant findings or point to material elsewhere in the
-   specification. It is optional: this document does not require the section,
-   including in Internet-Drafts intended for publication as IETF RFCs, or a
-   statement that there are no new operational or management considerations.
-   Authors and WGs retain discretion over whether and how to present the
-   analysis.
+   specification.
 
    Authors are encouraged to evaluate the operational
    ({{sec-oper-consid}}) and manageability ({{sec-mgmt-consid}}) aspects of a
@@ -397,8 +386,7 @@ contributor:
 
    Operational and manageability questions are most useful when considered
    early in protocol design, while design choices remain open. Early
-   Internet-Draft revisions can identify relevant questions and assumptions;
-   no particular section or boilerplate is required.
+   Internet-Draft revisions can identify relevant questions and assumptions.
 
    Where an "Operational Considerations" section is included, it can discuss
    the topics in this document that are relevant to the protocol and its
