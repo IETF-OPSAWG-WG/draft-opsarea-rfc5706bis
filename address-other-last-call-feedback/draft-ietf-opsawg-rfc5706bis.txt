@@ -2313,10 +2313,10 @@ Table of Contents
 Appendix A.  Operational Considerations Checklist
 
    This appendix provides optional prompts to help Protocol Designers
-   and working groups identify operational and management topics
-   relevant to a specification.  It does not impose documentation
-   requirements or require an answer to every item.  Each prompt points
-   to relevant guidance in this document.
+   and WGs identify operational and management topics relevant to a
+   specification.  It does not impose documentation requirements or
+   require an answer to every item.  Each prompt points to relevant
+   guidance in this document.
 
    This checklist is intended for use by document authors and the
    working groups that develop protocol documents.  A separate list of
