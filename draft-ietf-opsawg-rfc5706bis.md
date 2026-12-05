@@ -195,7 +195,7 @@ contributor:
 
    An environment may use non-IETF management protocols or systems. These
    guidelines do not require replacing them with IETF mechanisms, defining
-   a formal Data Model, or providing a network management interface.
+   a formal Data Model or providing a management interface.
    Authors are not expected to predict every deployment or supply expertise
    they do not have. They can identify assumptions, limitations, and
    uncertainties that are reasonably foreseeable for the intended
