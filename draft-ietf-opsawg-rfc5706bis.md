@@ -221,7 +221,7 @@ contributor:
    design by revealing resource constraints, configuration or state
    requirements, diagnostic needs, upgrade behavior, and recovery
    assumptions. Authors and WGs are encouraged to consider such experience when it is
-   available. This guidance does not require running code or an implementation
+   available.
    as a condition of publication.
 
    A core principle of this document is to encourage early-on discussions rather than mandating any specific solution.
