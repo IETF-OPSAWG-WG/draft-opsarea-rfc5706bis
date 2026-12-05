@@ -2326,8 +2326,8 @@ Appendix A.  Operational Considerations Checklist
 A.1.  Documenting Relevant Considerations
 
    *  Would a dedicated "Operational Considerations" section help
-      readers find relevant analysis?  If included, is its placement
-      before Security Considerations useful?  (Section 3.1, Section 3.2)
+      readers find relevant analysis?  If included, is it placed before
+      Security Considerations?  (Section 3.1, Section 3.2)
 
    *  Does the specification make relevant operational assumptions,
       dependencies, and limitations available to readers, without
