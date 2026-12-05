@@ -1697,7 +1697,7 @@ The decision to incorporate all or part of these items into their work remains w
 
 ## Documenting Relevant Considerations
 
-- Would a dedicated "Operational Considerations" section help readers find relevant analysis? If included, is its placement before Security Considerations useful? ({{sec-oper-manag-considerations}}, {{sec-placement-sec}})
+- Would a dedicated "Operational Considerations" section help readers find relevant analysis? If included, is it placed before Security Considerations? ({{sec-oper-manag-considerations}}, {{sec-placement-sec}})
 - Does the specification make relevant operational assumptions, dependencies, and limitations available to readers, without requiring an item-by-item account of inapplicable topics? ({{sec-oper-manag-considerations}})
 - If relevant considerations are described elsewhere in the same document, would a brief pointer help readers find them without duplication? ({{sec-oper-manag-considerations}})
 - If supplementary considerations are documented separately, is the reference classified according to whether the other document is necessary to understand or implement the specification? ({{sec-this-doc}})
