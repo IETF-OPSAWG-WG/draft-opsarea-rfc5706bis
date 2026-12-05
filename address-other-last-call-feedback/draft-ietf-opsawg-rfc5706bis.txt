@@ -238,15 +238,16 @@ Table of Contents
    could be addressed.  Where useful, they can identify management
    protocols or Data Models, whether standardized or otherwise.
 
-   A protocol specification should not be held up waiting for operations
-   and management solutions or supporting tooling to be developed.  This
-   is particularly relevant when an extension builds on a base protocol
-   with existing gaps.  Authors are encouraged to describe reasonably
-   foreseeable assumptions, dependencies, and limitations that affect
-   the new work, but are not expected to repair every inherited gap.
-   Some operational and tooling guidance can only be determined through
-   deployment experience; authors can identify what remains unknown
-   rather than present speculation as established guidance.
+   In general, a protocol specification should not be held up waiting
+   for all operations and management solutions or supporting tooling to
+   be developed.  This is particularly relevant when an extension builds
+   on a base protocol with existing gaps.  Authors are encouraged to
+   describe reasonably foreseeable assumptions, dependencies, and
+   limitations that affect the new work, but are not expected to repair
+   every inherited gap.  Some operational and tooling guidance can only
+   be determined through deployment experience; authors can identify
+   what remains unknown rather than present speculation as established
+   guidance.
 
    Implementation and interoperability experience can inform operational
    design by revealing resource constraints, configuration or state
