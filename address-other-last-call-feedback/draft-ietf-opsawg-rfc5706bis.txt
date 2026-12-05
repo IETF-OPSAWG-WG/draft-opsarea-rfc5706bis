@@ -514,7 +514,7 @@ Table of Contents
    *  Move the "Operational Considerations" checklist in Appendix A of
       [RFC5706] to a Checklist [CHECKLIST] maintained in GitHub
 
-   *  Add an optional "Operational Considerations Checklist" appendix
+   *  Add an "Operational Considerations Checklist" appendix
       (Appendix A) with questions to help authors and WGs identify
       relevant topics
 
