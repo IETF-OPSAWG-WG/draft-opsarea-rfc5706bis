@@ -335,10 +335,10 @@ Table of Contents
       platform [RFC3444].  See Sections 5.2 and 5.3.1 for further
       discussion of Information Models.
 
-      -  Management Considerations: Considerations concerning the use of
-         management technologies, including management protocols and the
-         design of management Data Models, to manage a protocol or its
-         implementation.
+   *  Management Considerations: Considerations concerning the use of
+      management technologies, including management protocols and the
+      design of management Data Models, to manage a protocol or its
+      implementation.
 
    *  Network Device: A device that implements one or more network
       protocols and participates in network operations.  This term
