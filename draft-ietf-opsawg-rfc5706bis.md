@@ -275,7 +275,7 @@ contributor:
       or platform {{?RFC3444}}. See Sections {{<sec-interop}} and {{<sec-im-design}} for
       further discussion of Information Models.
 
-   * Management Considerations: Considerations concerning the use of
+* Management Considerations: Considerations concerning the use of
       management technologies, including management protocols and the design
       of management Data Models, to manage a protocol or its implementation.
 
