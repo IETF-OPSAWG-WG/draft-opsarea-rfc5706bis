@@ -7,14 +7,14 @@ Internet-Draft                                   Everything OPS & Arrcus
 Obsoletes: 5706 (if approved)                                  J. Clarke
 Updates: 2360 (if approved)                                        Cisco
 Intended status: Best Current Practice                         A. Farrel
-Expires: 22 May 2027                                  Old Dog Consulting
+Expires: 8 June 2027                                  Old Dog Consulting
                                                               S. Barguil
                                                                    Nokia
                                                             C. Pignataro
                                                     Blue Fern Consulting
                                                                  R. Chen
                                                                      ZTE
-                                                        18 November 2026
+                                                         5 December 2026
 
 
       Guidelines for Considering Operations and Management in IETF
@@ -56,7 +56,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 22 May 2027.
+   This Internet-Draft will expire on 8 June 2027.
 
 Copyright Notice
 
@@ -80,11 +80,9 @@ Table of Contents
    2.  Terminology
    3.  Documenting Operational Considerations in IETF Specifications
      3.1.  "Operational Considerations" Section
-     3.2.  "Operational Considerations" Section Boilerplate When No
-           New Considerations Exist
-     3.3.  Placement of the "Operational Considerations" Section
-     3.4.  Changes Since RFC 5706
-     3.5.  Update to RFC 2360
+     3.2.  Placement of the "Operational Considerations" Section
+     3.3.  Changes Since RFC 5706
+     3.4.  Update to RFC 2360
    4.  How Will the New Protocol or Protocol Extension Fit into the
            Current Environment?
      4.1.  Installation and Initial Setup
@@ -162,10 +160,10 @@ Table of Contents
    on "Guide for Internet Standards Writers" to obsolete references to
    mandatory MIBs and instead focus on documenting holistic
    manageability and operational considerations as described in
-   Section 3.  The update is provided in Section 3.5.  Further, this
+   Section 3.  The update is provided in Section 3.4.  Further, this
    document removes outdated references and aligns with current
    practices, protocols, and technologies used in operating and managing
-   devices, networks, and services.  Refer to Section 3.4 for more
+   devices, networks, and services.  Refer to Section 3.3 for more
    details.
 
 1.1.  This Document
@@ -458,10 +456,6 @@ Table of Contents
    *  Where one or more of those topics is not relevant, the section
       briefly explains why.
 
-   *  Where there are no new operations or manageability requirements at
-      all, the section can contain the statement in Section 3.2,
-      followed by a brief rationale.
-
    *  Where the considerations are already described in other parts of
       the same document, the section summarizes them and points to the
       relevant sections rather than repeating the material.
@@ -503,48 +497,16 @@ Table of Contents
    any high-level requirements that future protocol designs should
    address.  It is not expected to detail specific configuration
    parameters or management interfaces unless they are integral to the
-   architecture itself.  If the architecture document does not introduce
-   new operational considerations, the boilerplate statement in
-   Section 3.2 can be used.
+   architecture itself.
 
-3.2.  "Operational Considerations" Section Boilerplate When No New
-      Considerations Exist
-
-   After a Protocol Designer has considered the manageability
-   requirements of a New Protocol or Protocol Extension, they may
-   determine that no management functionality or operational best-
-   practice clarifications are needed.  It would be helpful to
-   reviewers, those who may update or write extensions to the protocol
-   in the future, and those deploying the protocol, to know the
-   rationale for the decisions on the protocol's manageability at the
-   time of its design.
-
-   Where an "Operational Considerations" section is included and there
-   are no new manageability or deployment considerations, it is
-   recommended that the section contain the following simple statement,
-   followed by a brief explanation of why that is the case.
-
-   "There are no new operations or manageability requirements introduced
-     by this document.
-
-     [Brief rationale goes here]"
-
-   The presence of such a section would indicate to the reader that due
-   consideration has been given to manageability and operations.
-
-   When the specification is a Protocol Extension, and the base protocol
-   already addresses the relevant operational and manageability
-   considerations, it is helpful to reference the considerations section
-   of the base document.
-
-3.3.  Placement of the "Operational Considerations" Section
+3.2.  Placement of the "Operational Considerations" Section
 
    It is recommended that the section be placed immediately before the
    Security Considerations section.  Reviewers interested in this
    section will find it easily, and this placement could simplify the
    development of tools to detect its presence.
 
-3.4.  Changes Since RFC 5706
+3.3.  Changes Since RFC 5706
 
    The following changes have been made to the guidelines published in
    [RFC5706]:
@@ -578,7 +540,7 @@ Table of Contents
 
    *  Add an "Operational and Management Tooling Considerations" section
 
-3.5.  Update to RFC 2360
+3.4.  Update to RFC 2360
 
    This document replaces this text from Section 2.14 of RFC 2360
    [BCP22]:
@@ -2373,14 +2335,10 @@ A.1.  "Operational Considerations" Section
 
    *  Does the specification include an "Operational Considerations"
       section, placed immediately before the Security Considerations
-      section?  (Section 3.1, Section 3.3)
+      section?  (Section 3.1, Section 3.2)
 
    *  If one or more of the topics raised in this document is not
       relevant, does the section briefly explain why?  (Section 3.1)
-
-   *  If there are no new operational considerations, does the section
-      include the appropriate boilerplate with explanation?
-      (Section 3.2)
 
    *  If the considerations are described elsewhere in the same
       document, does the section summarize them and point to those
