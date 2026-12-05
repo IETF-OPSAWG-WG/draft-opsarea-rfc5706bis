@@ -99,11 +99,12 @@ contributor:
 
    This document obsoletes RFC 5706, replacing it completely and updating
    it with new operational and management techniques and mechanisms. It also
-   updates RFC 2360 to obsolete mandatory MIB creation. Finally, it recommends
-   that new RFCs in the IETF Stream that define New Protocols or Protocol
-   Extensions or describe their use (including relevant YANG Data Models) include
-   an "Operational Considerations" section, while clarifying that no such
-   section is needed when there are no new considerations to document.
+   updates RFC 2360 to obsolete mandatory MIB creation. Authors are encouraged
+   to consider operational and management aspects when designing New Protocols
+   and Protocol Extensions and to include an "Operational Considerations"
+   section when it would usefully document that analysis. This document does
+   not require such a section or a statement that there are no new
+   considerations.
 
 --- middle
 
@@ -124,11 +125,11 @@ contributor:
    process.
 
    This document obsoletes {{?RFC5706}} and updates its content
-   with new operational and management considerations. It also
-   recommends that new RFCs in the IETF Stream that define New Protocols or
-   Protocol Extensions or describe their use (including relevant YANG
-   Data Models) include an "Operational Considerations" section covering
-   both operational and management considerations.
+   with new operational and management considerations. Authors are encouraged
+   to include an "Operational Considerations" section when it provides a
+   useful place to document relevant operational and management aspects.
+   Neither this document nor the recommendation to use such a section requires
+   a dedicated section or a statement that there are no new considerations.
 
    Additionally, this document updates {{Section 2.14 of RFC2360@BCP22}} on "Guide for Internet Standards Writers"
    to obsolete references to mandatory MIBs and instead focus on documenting holistic manageability and operational
@@ -155,53 +156,80 @@ contributor:
 
    Suitable operational and management approaches may vary for different areas, WGs,
    and protocols in the IETF. This document does not prescribe
-   a fixed solution or format in dealing with operational and management
-   aspects of IETF protocols. However, these aspects should be
-   considered for any New Protocol or Protocol Extension.
+   a fixed solution or format for addressing operational and management
+   aspects. Authors and WGs are encouraged to consider these aspects for
+   New Protocols and Protocol Extensions and to document relevant findings
+   in a form that suits the specification.
 
    A WG may decide that its protocol does not need interoperable
-   operational and management or a standardized Data Model, but this should be a
-   deliberate and documented decision, not the result of omission. This document
-   provides some guidelines for those considerations.
+   operational and management mechanisms or a standardized Data Model.
+   This document provides guidance to help make that design decision; it
+   does not require the decision or its rationale to appear in a dedicated
+   section.
 
    This document recognizes a distinction between management and operational
-   considerations, although the two are closely related. However, for New
-   Protocols or Protocol Extensions a single "Operational Considerations" section
-   is recommended rather than separate sections.
-   This section is intended to address both management and operational aspects.
+   considerations, although the two are closely related. For New Protocols
+   or Protocol Extensions, a single "Operational Considerations" section can
+   be a useful way to present both topics, rather than separate sections.
    Operational considerations pertain to the deployment and functioning of protocols
    within a network, regardless of whether a management protocol is in active use.
    Management considerations focus on the use of management technologies, such as
-   management protocols and the design of management Data Models. Both topics should
-   be described within the "Operational Considerations" section.
+   management protocols and the design of management Data Models. Authors may
+   use a dedicated section to summarize relevant material and point to other
+   parts of the specification or supplementary guidance.
 
-   It is possible that the operational considerations will require significant amounts of text and need to be presented in
-   a separate document. This saves the protocol specification from becoming overwhelmed or bloated. In this case the
-   Operational Considerations section may contain just a short overview description of the material and a reference to
-   other documents that contain the details, but those references must be normative.
+   Detailed operational guidance may be presented in a separate document.
+   When a specification includes an overview or pointer to that guidance,
+   a reference is normative only when the referenced material is necessary
+   to understand or implement the specification or its required behavior.
+   References to supplementary deployment advice or operational experience
+   may be informative. A separate document need not be completed before the
+   specification unless it provides a normative dependency.
 
 ## Audience {#sec-audience}
 
-   The guidelines are intended to be useful to authors
-   writing protocol specifications.
-   They outline what to consider for operations, management, and deployment, how to document
-   those aspects, and how to present them in a consistent format.
-    This document is intended to offer a flexible set of
-   guiding principles applicable to various circumstances. It provides a framework for WGs
-   to ensure that operational considerations are an integral part of the protocol design process, and
-   its use should not be misinterpreted as imposing new hurdles on work in other areas.
+   These guidelines help authors consider operations, management, and
+   deployment in the environments for which a protocol is intended. Many
+   examples reflect ISP, wide-area network, and datacenter operations; they
+   are not a prescription to apply that management model to every protocol.
+   Authors should consider which entities can configure, observe, or maintain
+   the system and which constraints are relevant, such as limited energy or
+   memory, intermittent connectivity, unattended operation, or the absence
+   of a central network operator.
 
-   Protocol Designers should consider which operations and management
-   needs are relevant to their protocol, document how those needs could
-   be addressed, and suggest (preferably standard) management protocols
-   and Data Models that could be used to address those needs. This is
-   similar to a WG that considers which security threats are relevant to
-   their protocol, documents (in the required Security Considerations section,
-   per Guidelines for Writing RFC Text on Security Considerations {{?BCP72}})
-   how threats should be mitigated, and then suggests appropriate standard
-   protocols that could mitigate the threats.
+   An environment may use non-IETF management protocols or systems. These
+   guidelines do not require replacing them with IETF mechanisms, defining
+   a formal Data Model, or providing a network management interface.
+   Authors are not expected to predict every deployment or supply expertise
+   they do not have. They can identify assumptions, limitations, and
+   uncertainties that are reasonably foreseeable for the intended
+   environment. A dedicated "Operational Considerations" section is one
+   optional way to record useful findings; it is not a condition of
+   publication.
 
-   It is not the intention that a protocol specification document should be held up waiting for operations and management solutions, or for supporting tooling, to be developed.  This is particularly the case when a protocol extension is proposed, but the base protocol is missing operations or management solutions.  However, it is the intent that new documents should clearly articulate the operations and management of that new work to fill any such gaps. Some operational and tooling guidance can only be determined through deployment experience. In such cases, authors should document what is reasonably foreseeable at design time.
+   Protocol Designers are encouraged to consider which operational and
+   management needs are relevant to their protocol and how those needs could
+   be addressed. Where useful, they can identify management protocols or
+   Data Models, whether standardized or otherwise. This guidance does not
+   establish an Operational Considerations section as a requirement
+   equivalent to the required Security Considerations section.
+
+   A protocol specification should not be held up waiting for operations and
+   management solutions or supporting tooling to be developed. This is
+   particularly relevant when an extension builds on a base protocol with
+   existing gaps. Authors are encouraged to describe reasonably foreseeable
+   assumptions, dependencies, and limitations that affect the new work, but
+   are not expected to repair every inherited gap. Some operational and
+   tooling guidance can only be determined through deployment experience;
+   authors can identify what remains unknown rather than present speculation
+   as established guidance.
+
+   Implementation and interoperability experience can inform operational
+   design by revealing resource constraints, configuration or state
+   requirements, diagnostic needs, upgrade behavior, and recovery
+   assumptions. WGs are encouraged to consider such experience when it is
+   available. This guidance does not require running code or an implementation
+   as a condition of publication.
 
    A core principle of this document is to encourage early-on discussions rather than mandating any specific solution.
    It does not impose a specific management or operational solution,
@@ -210,13 +238,12 @@ contributor:
    identified operational considerations within the document that specifies
    a New Protocol or Protocol Extension itself.
 
-   If Protocol Designers conclude that the technology can be
-   managed solely by using Proprietary Interfaces or that it does
-   not need any structured or standardized Data Model, this might be fine,
-   but it is a decision that should be explicit in an operational considerations discussion
-   -- that this is how the protocol will need to be operated and managed.
-   Protocol Designers should avoid deferring operations and manageability to a later
-   phase of the development of the specification.
+   A protocol may be managed using proprietary interfaces or without a
+   structured or standardized Data Model. Where that choice affects
+   interoperability, deployment, or maintenance, authors are encouraged
+   to explain the relevant assumptions in the specification. Operational
+   and management questions are best considered while design choices remain
+   open, without requiring every question to be resolved before publication.
 
    When a WG considers operations and management functionality for a
    protocol, the document should contain enough information for readers
@@ -347,68 +374,64 @@ contributor:
       people, or an IETF WG involved in the development and specification
       of New Protocols or Protocol Extensions.
 
-* Technical Document:
-      This includes any document that describes the
-      design, specification, implementation, or deployment of a new Protocol or Protocol Extensions.
-
 # Documenting Operational Considerations in IETF Specifications {#sec-doc-req-ietf-spec}
 
 ## "Operational Considerations" Section {#sec-oper-manag-considerations}
 
-   Authors of Internet-Drafts that document a technical specification for a New
-   Protocol or Protocol Extension or describe their use are strongly encouraged
-   to include an "Operational Considerations" section, particularly if it is
-   the intention that the document will be advanced for publication as an IETF
-   RFC. This is a recommended practice rather than a mandatory document
-   structure: WGs and authors retain discretion over whether, and how, to
-   present this material, as discussed further below.
+   Authors are encouraged to consider the operational and management aspects
+   of a New Protocol or Protocol Extension. A dedicated "Operational
+   Considerations" section can be useful when it provides a clear place to
+   summarize relevant findings or point to material elsewhere in the
+   specification. It is optional: this document does not require the section,
+   including in Internet-Drafts intended for publication as IETF RFCs, or a
+   statement that there are no new operational or management considerations.
+   Authors and WGs retain discretion over whether and how to present the
+   analysis.
 
-   After evaluating the operational ({{sec-oper-consid}}) and manageability ({{sec-mgmt-consid}}) aspects of a New
-   Protocol or Protocol Extension, the resulting practices and
-   requirements should be documented
-   in an "Operational Considerations" section within the
-   specification. Since protocols are intended for operational deployment and
-   management within real networks, it is expected that such considerations
-   will be relevant in most cases.
+   Authors are encouraged to evaluate the operational
+   ({{sec-oper-consid}}) and manageability ({{sec-mgmt-consid}}) aspects of a
+   New Protocol or Protocol Extension. When the resulting information is
+   useful to readers, it can be documented in an "Operational Considerations"
+   section or in other appropriate parts of the specification. A concise
+   section may summarize and point to existing material rather than repeat it.
 
-   It is also recommended that operational and manageability considerations
-   be addressed early in the protocol design process. Consequently, early
-   revisions of Internet-Drafts are encouraged to include an "Operational
-   Considerations" section.
+   Operational and manageability questions are most useful when considered
+   early in protocol design, while design choices remain open. Early
+   Internet-Draft revisions can identify relevant questions and assumptions;
+   no particular section or boilerplate is required.
 
-   Where an "Operational Considerations" section is included, it should discuss
-   the management and operations topics raised in this document.
-   When one or more of these topics is not relevant, it would be helpful
-   to include a brief statement explaining why it is not
-   relevant or applicable for the New Protocol or Protocol Extension.
-   Of course, additional relevant operational and manageability topics
-   should be included as well. A concise checklist of key questions is
-   provided in {{sec-checklist}}.
+   Where an "Operational Considerations" section is included, it can discuss
+   the topics in this document that are relevant to the protocol and its
+   intended environment. The section need not address every topic or explain
+   every inapplicable item. Additional relevant topics may also be included.
+   The checklist in {{sec-checklist}} provides optional prompts for authors
+   and WGs.
 
    What such a section contains depends on the case:
 
-   *  Where the New Protocol or Protocol Extension raises operational and
-      manageability considerations, the section discusses the relevant
-      topics raised in this document.
+   *  Where a New Protocol or Protocol Extension raises operational and
+      manageability considerations, authors can document relevant topics
+      in the section or elsewhere in the specification.
 
-   *  Where one or more of those topics is not relevant, the section
-      briefly explains why.
+   *  Authors may explain why a topic is not relevant when doing so helps
+      readers understand a design choice or an otherwise plausible concern.
 
    *  Where the considerations are already described in other parts of the
-      same document, the section summarizes them and points to the relevant
-      sections rather than repeating the material.
+      same document, a section can summarize them and point to the relevant
+      sections rather than repeat the material.
 
-   *  Where the considerations require significant text and are presented in
-      a separate document, the section contains a short overview and a
-      normative reference to that document, as described in
+   *  Where supplementary considerations are presented in a separate
+      document, a section can provide a short overview and a reference
+      classified according to whether the other document is necessary to
+      understand or implement the specification, as described in
       {{sec-this-doc}}.
 
-  For New Protocol or Protocol Extension specifications that contain
-  Data Models (e.g., YANG) and other schema artifacts (JSON schema, YAML, CDDL, etc.), such artifacts
-  may be consumed out of the RFCs that specify them. As such, it is recommended
-  that operational aspects for a Data Model (and similar artifacts) are
-  documented as part of the model itself. Such considerations should not be
-  duplicated in the narrative part of a specification that includes such artifacts.
+  Data Models (e.g., YANG) and other schema artifacts (JSON Schema, YAML,
+  CDDL, etc.) may be consumed separately from the RFCs that specify them.
+  Authors are encouraged to document operational aspects in the artifact
+  descriptions where appropriate. A dedicated section, if used, can provide
+  a brief overview and point to that material without duplicating it. Merely
+  including a schema artifact does not imply a need for a separate section.
 
 For example:
 
@@ -420,11 +443,17 @@ For example:
 > Also, {{?I-D.ietf-ippm-ioam-integrity-yang}} is an example of a document that follows
 > the above guidance by documenting operational aspects as part of the YANG module itself.
 
-  For architecture documents, a dedicated "Operational Considerations" section is particularly useful where the architecture introduces new operational considerations with normative implications for downstream protocol designs. When included, it should focus on describing the intended deployment environment, assumptions about network operations, potential impacts on existing operational practices, and any high-level requirements that future protocol designs should address. It is not expected to detail specific configuration parameters or management interfaces unless they are integral to the architecture itself.
+  For architecture documents, a dedicated "Operational Considerations"
+  section may be useful when the architecture introduces operational
+  assumptions or requirements for downstream protocol designs. If included,
+  it can focus on the intended deployment environment, operational
+  assumptions, impacts on existing practices, and high-level requirements.
+  It need not detail configuration parameters or management interfaces
+  unless those are integral to the architecture.
 
 ## Placement of the "Operational Considerations" Section {#sec-placement-sec}
 
-   It is recommended that the section be
+   When authors choose to include the section, it is recommended that it be
    placed immediately before the Security Considerations section.
    Reviewers interested in this section will find it easily, and this
    placement could simplify the development of tools to detect its
@@ -438,9 +467,9 @@ For example:
 - Indicate that this document updates RFC 2360 and add the relevant updated text
 - Move the "Operational Considerations" checklist in {{Appendix A of ?RFC5706}} to a Checklist {{CHECKLIST}} maintained in GitHub
 
-- Add a concise "Operational Considerations Checklist" appendix ({{sec-checklist}}) with key questions that should be addressed in protocol specifications
+- Add an optional "Operational Considerations Checklist" appendix ({{sec-checklist}}) with questions to help authors and WGs identify relevant topics
 
-- Add a recommendation to include an "Operational Considerations" section in new RFCs that document a technical specification for a New Protocol or Protocol Extension or describe their use in the IETF Stream, along with specific guidance on its content.
+- Encourage authors to use an "Operational Considerations" section when it is useful for documenting relevant operational and management analysis, without requiring a particular section or boilerplate.
 
 - Update the operational and manageability-related technologies to reflect over 15 years of advancements
 
@@ -645,6 +674,16 @@ state during the transition.
    comply with {{?BCP133}} to prevent congestion collapse and ensure
    network stability.
 
+   Where relevant, authors are encouraged to describe failure detection,
+   recovery, convergence behavior, and expected scale limits. This can
+   include assumptions about remaining connectivity and simultaneous
+   failures, and distinguish recovery provided by the protocol from recovery
+   that depends on operator or management-system intervention. Known
+   limitations and questions that remain to be validated through
+   implementation or deployment experience can be recorded without
+   requiring authors to demonstrate every deployment scenario or resolve
+   every limitation before publication.
+
    A protocol could send active monitoring packets on the wire. Without careful
    consideration, active monitoring might achieve high accuracy at the cost of
    generating an excessive number of monitoring packets.
@@ -710,7 +749,21 @@ Protocol Designers should account for MTU constraints when designing protocols t
    Security operators extensively rely upon Indicators of Compromise (IoCs) {{?RFC9424}}. The deployment of a New Protocol or Protocol Extension may change the type, locations, or availability of IoCs. Protocol Designers should outline such changes to ensure operators can manage and defend their networks, systems, and devices consistently.
 Consider the operators' requirement for digital forensics from the network or endpoints with critical information found in logs. Logging events schema and guidance for operators should be considered when designing a New Protocol or Protocol Extension to ensure operators have the information they need. {{?I-D.ietf-quic-qlog-main-schema}} is an example of extensible structured logging.
 
-An increasing number of New Protocols and Protocol Extensions encrypt metadata that was previously available to passive inspection, such as QUIC {{?RFC9000}}, TLS 1.3 {{?RFC9846}}, Encrypted Client Hello {{?RFC9849}}, and DNS over HTTPS (DoH) {{?RFC8484}}. This creates a tension between the privacy goals of such protocols and the visibility that security operators have historically relied upon. Protocol Designers should acknowledge this tension and, where passive visibility is reduced, consider alternative diagnostic mechanisms, such as endpoint-based telemetry or logging, that preserve operators' ability to detect and respond to threats without undermining the protocol's privacy objectives.
+Protocols such as QUIC {{?RFC9000}}, TLS 1.3 {{?RFC9846}}, Encrypted Client
+Hello {{?RFC9849}}, and DNS over HTTPS (DoH) {{?RFC8484}} protect information
+that might otherwise be exposed to passive observation. These protections
+support the objective in BCP 188 {{?RFC7258}} of mitigating pervasive
+monitoring, which is an attack. Operational guidance should not require
+weakening those protections or restoring passive access to protected
+information.
+
+Protocol Designers are encouraged to consider diagnostics that are
+consistent with the protocol's security and privacy objectives, such as
+appropriately authorized endpoint telemetry or logging. Designs should
+consider data minimization, access control, retention, and the possibility
+that diagnostic data itself exposes sensitive information. The appropriate
+mechanisms depend on the deployment and trust relationships; operational
+needs do not imply unrestricted access to user traffic or endpoint data.
 
 Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. Indicators of compromise, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also {{sec-oper-mgmt-tooling}}).
 
@@ -1216,13 +1269,12 @@ DM         DM        DM     --> concrete/detailed model
    Configuration management applies to a broad range of deployment
    environments, including conventional network devices, IoT device fleets,
    containerized workloads, cloud-hosted services, and home network
-   equipment. While many examples in this section are drawn from network
-   device management, the principles apply equally to any environment where
-   the protocol is deployed. Protocol Designers should consider how
-   configuration is managed in the environments relevant to their protocol,
-   acknowledging centralized configuration management approaches (e.g.,
-   intent-based or model-driven systems) beyond conventional per-device
-   management.
+   equipment. Many examples in this section are drawn from network device
+   management; their applicability depends on the intended environment,
+   available resources, and division of responsibility. Protocol Designers
+   should consider how configuration is managed in environments relevant to
+   their protocol, including centralized approaches (e.g., intent-based or
+   model-driven systems) and non-IETF management systems where applicable.
 
    A Protocol Designer should document the basic configuration
    parameters that need to be instrumented for a New Protocol or Protocol Extension, as well
@@ -1551,15 +1603,16 @@ DM         DM        DM     --> concrete/detailed model
    leveraged or extended to support the management and operation of these new
    specifications.
 
-   The {{?NEMOPS=RFC9968}} workshop highlighted a
-   consistent theme applicable beyond network management protocols: the
-   "ease of use" and adaptability of existing tools are critical factors
-   for successful adoption. Therefore, a new specification should provide
-   examples using existing, common tooling, or running code that demonstrate
-   how to perform key operational tasks.
+   The {{?NEMOPS=RFC9968}} workshop highlighted the importance of ease of
+   use and adaptability of operational tools. During development, examples
+   using available tools or running code can help evaluate whether key
+   operational tasks are practical. Such examples are useful evidence, not
+   a requirement to produce an implementation or new tool before
+   publication.
 
-   Specifically, the following tooling-related aspects should be considered in the operational considerations section,
-   prioritizing the adaptation of existing tools:
+   The following tooling-related aspects can inform operational analysis,
+   including whether adapting existing tools is practical. They need not be
+   documented in a dedicated "Operational Considerations" section.
 
    *  Leveraging Existing Tooling: Before considering new tools, assess whether
       existing tooling, such as monitoring systems, logging platforms,
@@ -1575,12 +1628,12 @@ DM         DM        DM     --> concrete/detailed model
      track its performance metrics or whether existing security tools can be
      adapted to analyze its traffic patterns.
 
-  *  New Tools: Only when existing tools are demonstrably
-     inadequate for managing and operating the elements of the new specification
-     should the development of new tools be considered. In such cases,
-     carefully define the specific requirements for these new tools, focusing
-     on the functionalities that cannot be achieved through adaptation or
-     extension of existing solutions.
+  *  New Tools: When existing tools are demonstrably inadequate or
+     impractical for managing and operating the elements of the new
+     specification, the development of new tools may be considered. In such
+     cases, define the specific requirements for these tools, focusing on
+     functions that cannot be achieved through adaptation or extension of
+     existing solutions.
 
   *  IETF Hackathons for Manageability Testing:
      IETF Hackathons {{IETF-HACKATHONS}}
@@ -1629,14 +1682,6 @@ DM         DM        DM     --> concrete/detailed model
 
    This document does not have any IANA actions required.
 
-# Operational Considerations {#sec-oper-mgmt-consid}
-
-   There are no new operations or manageability requirements introduced
-   by this document.
-
-   Although this document focuses on operations and manageability guidance, it does not define a New Protocol, a Protocol Extension, or an architecture.
-
-
 #  Security Considerations {#sec-security}
 
    This document provides guidelines for Protocol Designers for
@@ -1650,7 +1695,11 @@ DM         DM        DM     --> concrete/detailed model
 
 # Operational Considerations Checklist {#sec-checklist}
 
-This appendix provides a concise checklist of key questions that Protocol Designers should address in the "Operational Considerations" section of their specifications. Each item references the relevant section of this document for detailed guidance.
+This appendix provides optional prompts to help Protocol Designers and
+working groups identify operational and management topics relevant to a
+specification. It does not impose documentation requirements or require an
+answer to every item. Each prompt points to relevant guidance in this
+document.
 
 This checklist is intended for use by document authors and the working groups that develop protocol documents. A separate list
 of guidelines and a checklist of questions to consider when reviewing a document to evaluate whether the document addresses common
@@ -1658,12 +1707,12 @@ operations and management needs is provided in {{CHECKLIST}}.
 
 The decision to incorporate all or part of these items into their work remains with Protocol Designers and WGs themselves.
 
-## "Operational Considerations" Section
+## Documenting Relevant Considerations
 
-- Does the specification include an "Operational Considerations" section, placed immediately before the Security Considerations section? ({{sec-oper-manag-considerations}}, {{sec-placement-sec}})
-- If one or more of the topics raised in this document is not relevant, does the section briefly explain why? ({{sec-oper-manag-considerations}})
-- If the considerations are described elsewhere in the same document, does the section summarize them and point to those sections? ({{sec-oper-manag-considerations}})
-- If the considerations are documented separately, does the section give a short overview and a normative reference to that document? ({{sec-this-doc}})
+- Would a dedicated "Operational Considerations" section help readers find relevant analysis? If included, is its placement before Security Considerations useful? ({{sec-oper-manag-considerations}}, {{sec-placement-sec}})
+- Does the specification make relevant operational assumptions, dependencies, and limitations available to readers, without requiring an item-by-item account of inapplicable topics? ({{sec-oper-manag-considerations}})
+- If relevant considerations are described elsewhere in the same document, would a brief pointer help readers find them without duplication? ({{sec-oper-manag-considerations}})
+- If supplementary considerations are documented separately, is the reference classified according to whether the other document is necessary to understand or implement the specification? ({{sec-this-doc}})
 
 ## Operational Fit
 
