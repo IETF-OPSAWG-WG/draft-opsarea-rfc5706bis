@@ -222,7 +222,6 @@ contributor:
    requirements, diagnostic needs, upgrade behavior, and recovery
    assumptions. Authors and WGs are encouraged to consider such experience when it is
    available.
-   as a condition of publication.
 
    A core principle of this document is to encourage early-on discussions rather than mandating any specific solution.
    It does not impose a specific management or operational solution,
