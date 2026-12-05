@@ -207,7 +207,7 @@ contributor:
    be addressed. Where useful, they can identify management protocols or
    Data Models, whether standardized or otherwise.
 
-   A protocol specification should not be held up waiting for operations and
+   In general, a protocol specification should not be held up waiting for all operations and
    management solutions or supporting tooling to be developed. This is
    particularly relevant when an extension builds on a base protocol with
    existing gaps. Authors are encouraged to describe reasonably foreseeable
