@@ -394,10 +394,6 @@ contributor:
    *  Where one or more of those topics is not relevant, the section
       briefly explains why.
 
-   *  Where there are no new operations or manageability requirements at
-      all, the section can contain the statement in {{sec-null-sec}}, followed
-      by a brief rationale.
-
    *  Where the considerations are already described in other parts of the
       same document, the section summarizes them and points to the relevant
       sections rather than repeating the material.
@@ -424,39 +420,7 @@ For example:
 > Also, {{?I-D.ietf-ippm-ioam-integrity-yang}} is an example of a document that follows
 > the above guidance by documenting operational aspects as part of the YANG module itself.
 
-  For architecture documents, a dedicated "Operational Considerations" section is particularly useful where the architecture introduces new operational considerations with normative implications for downstream protocol designs. When included, it should focus on describing the intended deployment environment, assumptions about network operations, potential impacts on existing operational practices, and any high-level requirements that future protocol designs should address. It is not expected to detail specific configuration parameters or management interfaces unless they are integral to the architecture itself. If the architecture document does not introduce new operational considerations, the boilerplate statement in {{sec-null-sec}} can be used.
-
-## "Operational Considerations" Section Boilerplate When No New Considerations Exist {#sec-null-sec}
-
-   After a Protocol Designer has considered the manageability
-   requirements of a New Protocol or Protocol Extension, they may determine that no
-   management functionality or operational best-practice clarifications are
-   needed. It would be helpful to
-   reviewers, those who may update or write extensions to the protocol in the
-   future, and those deploying the protocol, to know the rationale
-   for the decisions on the protocol's manageability at the
-   time of its design.
-
-   Where an "Operational Considerations" section is included and there are no new
-   manageability or deployment considerations, it is recommended that the section
-   contain the following simple statement, followed by a brief explanation of
-   why that is the case.
-
-~~~~
-  "There are no new operations or manageability requirements introduced
-    by this document.
-
-    [Brief rationale goes here]"
-~~~~
-
-   The presence of such a
-   section would indicate to the reader that due
-   consideration has been given to manageability and operations.
-
-   When the specification is a Protocol Extension, and the base protocol
-   already addresses the relevant operational and manageability
-   considerations, it is helpful to reference the considerations section
-   of the base document.
+  For architecture documents, a dedicated "Operational Considerations" section is particularly useful where the architecture introduces new operational considerations with normative implications for downstream protocol designs. When included, it should focus on describing the intended deployment environment, assumptions about network operations, potential impacts on existing operational practices, and any high-level requirements that future protocol designs should address. It is not expected to detail specific configuration parameters or management interfaces unless they are integral to the architecture itself.
 
 ## Placement of the "Operational Considerations" Section {#sec-placement-sec}
 
@@ -1698,7 +1662,6 @@ The decision to incorporate all or part of these items into their work remains w
 
 - Does the specification include an "Operational Considerations" section, placed immediately before the Security Considerations section? ({{sec-oper-manag-considerations}}, {{sec-placement-sec}})
 - If one or more of the topics raised in this document is not relevant, does the section briefly explain why? ({{sec-oper-manag-considerations}})
-- If there are no new operational considerations, does the section include the appropriate boilerplate with explanation? ({{sec-null-sec}})
 - If the considerations are described elsewhere in the same document, does the section summarize them and point to those sections? ({{sec-oper-manag-considerations}})
 - If the considerations are documented separately, does the section give a short overview and a normative reference to that document? ({{sec-this-doc}})
 
