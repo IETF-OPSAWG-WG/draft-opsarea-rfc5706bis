@@ -455,7 +455,7 @@ For example:
 - Indicate that this document updates RFC 2360 and add the relevant updated text
 - Move the "Operational Considerations" checklist in {{Appendix A of ?RFC5706}} to a Checklist {{CHECKLIST}} maintained in GitHub
 
-- Add an optional "Operational Considerations Checklist" appendix ({{sec-checklist}}) with questions to help authors and WGs identify relevant topics
+- Add an "Operational Considerations Checklist" appendix ({{sec-checklist}}) with questions to help authors and WGs identify relevant topics
 
 - Encourage authors to use an "Operational Considerations" section when it is useful for documenting relevant operational and management analysis, without requiring a particular section or boilerplate.
 
