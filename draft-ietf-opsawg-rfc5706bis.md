@@ -170,7 +170,7 @@ contributor:
    Operational considerations pertain to the deployment and functioning of protocols
    within a network, regardless of whether a management protocol is in active use.
    Management considerations focus on the use of management technologies, such as
-   management protocols and the design of management Data Models. Authors may
+   management protocols and the design of management Data Models. Authors are encouraged
    use a dedicated section to summarize relevant material and point to other
    parts of the specification or supplementary guidance.
 
