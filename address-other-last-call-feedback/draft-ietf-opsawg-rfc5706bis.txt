@@ -199,9 +199,9 @@ Table of Contents
    regardless of whether a management protocol is in active use.
    Management considerations focus on the use of management
    technologies, such as management protocols and the design of
-   management Data Models.  Authors may use a dedicated section to
-   summarize relevant material and point to other parts of the
-   specification or supplementary guidance.
+   management Data Models.  Authors are encouraged use a dedicated
+   section to summarize relevant material and point to other parts of
+   the specification or supplementary guidance.
 
    Detailed operational guidance may be presented in a separate
    document.  When a specification includes an overview or pointer to
