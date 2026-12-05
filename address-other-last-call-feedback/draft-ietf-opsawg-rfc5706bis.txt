@@ -870,10 +870,10 @@ Table of Contents
    Protocols such as QUIC [RFC9000], TLS 1.3 [RFC9846], Encrypted Client
    Hello [RFC9849], and DNS over HTTPS (DoH) [RFC8484] protect
    information that might otherwise be exposed to passive observation.
-   These protections support the objective in BCP 188 [RFC7258] of
-   mitigating pervasive monitoring, which is an attack.  Operational
-   guidance should not require weakening those protections or restoring
-   passive access to protected information.
+   These protections support the objective in [BCP88] of mitigating
+   pervasive monitoring, which is an attack.  Operational guidance
+   should not require weakening those protections or restoring passive
+   access to protected information.
 
    Protocol Designers are encouraged to consider diagnostics that are
    consistent with the protocol's security and privacy objectives, such
@@ -1919,6 +1919,14 @@ Table of Contents
               Languages", BCP 47, RFC 5646, DOI 10.17487/RFC5646,
               September 2009, <https://www.rfc-editor.org/info/rfc5646>.
 
+   [BCP88]    Best Current Practice 88,
+              <https://www.rfc-editor.org/info/bcp88>.
+              At the time of writing, this BCP comprises the following:
+
+              Schryver, V., "IANA Considerations for the Point-to-Point
+              Protocol (PPP)", BCP 88, RFC 3818, DOI 10.17487/RFC3818,
+              June 2004, <https://www.rfc-editor.org/info/rfc3818>.
+
    [BCP133]   Best Current Practice 133,
               <https://www.rfc-editor.org/info/bcp133>.
               At the time of writing, this BCP comprises the following:
@@ -2148,10 +2156,6 @@ Table of Contents
               Protocol for the Exchange of Flow Information", STD 77,
               RFC 7011, DOI 10.17487/RFC7011, September 2013,
               <https://www.rfc-editor.org/rfc/rfc7011>.
-
-   [RFC7258]  Farrell, S. and H. Tschofenig, "Pervasive Monitoring Is an
-              Attack", BCP 188, RFC 7258, DOI 10.17487/RFC7258, May
-              2014, <https://www.rfc-editor.org/rfc/rfc7258>.
 
    [RFC7574]  Bakker, A., Petrocco, R., and V. Grishchenko, "Peer-to-
               Peer Streaming Peer Protocol (PPSPP)", RFC 7574,
