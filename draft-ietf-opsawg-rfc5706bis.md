@@ -1684,7 +1684,7 @@ DM         DM        DM     --> concrete/detailed model
 # Operational Considerations Checklist {#sec-checklist}
 
 This appendix provides optional prompts to help Protocol Designers and
-working groups identify operational and management topics relevant to a
+WGs identify operational and management topics relevant to a
 specification. It does not impose documentation requirements or require an
 answer to every item. Each prompt points to relevant guidance in this
 document.
