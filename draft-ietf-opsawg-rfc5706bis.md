@@ -744,13 +744,7 @@ monitoring, which is an attack. Operational guidance should not require
 weakening those protections or restoring passive access to protected
 information.
 
-Protocol Designers are encouraged to consider diagnostics that are
-consistent with the protocol's security and privacy objectives, such as
-appropriately authorized endpoint telemetry or logging. Designs should
-consider data minimization, access control, retention, and the possibility
-that diagnostic data itself exposes sensitive information. The appropriate
-mechanisms depend on the deployment and trust relationships; operational
-needs do not imply unrestricted access to user traffic or endpoint data.
+At the same time, operators have legitimate needs for diagnostics, incident response, and security monitoring. Protocol Designers are encouraged to identify mechanisms that address those needs in ways that are consistent with the protocol's security and privacy objectives, recognizing that different deployment environments involve different trust relationships and constraints.
 
 Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. Indicators of compromise, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also {{sec-oper-mgmt-tooling}}).
 
