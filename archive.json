@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-19T04:51:25.882756+00:00",
+  "timestamp": "2026-12-06T04:39:37.581621+00:00",
   "repo": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
   "labels": [
     {
@@ -19982,6 +19982,243 @@
           "body": "",
           "createdAt": "2026-11-17T21:43:58Z",
           "updatedAt": "2026-11-17T21:43:58Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "id": "PR_kwDOOWPBqs8AAAABUYaUog",
+      "title": "chore: Address other last call feedback",
+      "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/275",
+      "state": "CLOSED",
+      "author": "xorrkaz",
+      "authorAssociation": "MEMBER",
+      "assignees": [],
+      "labels": [],
+      "body": "This also makes things read better now that the ops considerations section is no longer mandatory.",
+      "createdAt": "2026-12-05T12:17:24Z",
+      "updatedAt": "2026-12-05T12:26:18Z",
+      "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "baseRefName": "main",
+      "baseRefOid": "2a1c6b294c6ddc68eeec6f18f565dbf6f9e7d690",
+      "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "headRefName": "address-other-last-call-feedback",
+      "headRefOid": "affc0fba3f236bdf57bfae0f08e84ce755dd55ff",
+      "closedAt": "2026-12-05T12:26:18Z",
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": []
+    },
+    {
+      "number": 276,
+      "id": "PR_kwDOOWPBqs8AAAABUYh4ZA",
+      "title": "Address other last call feedback",
+      "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/276",
+      "state": "OPEN",
+      "author": "xorrkaz",
+      "authorAssociation": "MEMBER",
+      "assignees": [],
+      "labels": [],
+      "body": "(edited by Med): see [DIFF](https://author-tools.ietf.org/api/iddiff?url_1=https://IETF-OPSAWG-WG.github.io/draft-opsarea-rfc5706bis/draft-ietf-opsawg-rfc5706bis.txt&url_2=https://IETF-OPSAWG-WG.github.io/draft-opsarea-rfc5706bis/address-other-last-call-feedback/draft-ietf-opsawg-rfc5706bis.txt) for convenience",
+      "createdAt": "2026-12-05T12:31:28Z",
+      "updatedAt": "2026-12-05T19:54:01Z",
+      "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "baseRefName": "main",
+      "baseRefOid": "2a1c6b294c6ddc68eeec6f18f565dbf6f9e7d690",
+      "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "headRefName": "address-other-last-call-feedback",
+      "headRefOid": "e64390d2ac6097b67edf9133fc78c091c2d28b29",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcdsDlQ",
+          "commit": {
+            "abbreviatedOid": "30c7515"
+          },
+          "author": "boucadair",
+          "authorAssociation": "COLLABORATOR",
+          "state": "CHANGES_REQUESTED",
+          "body": "some first comments",
+          "createdAt": "2026-12-05T18:26:00Z",
+          "updatedAt": "2026-12-05T18:45:09Z",
+          "comments": [
+            {
+              "originalPosition": 70,
+              "body": "```suggestion\n   management protocols and the design of management Data Models. Authors are encouraged\n```",
+              "createdAt": "2026-12-05T18:26:00Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 115,
+              "body": "```suggestion\n   a formal Data Model or providing a management interface.\n```",
+              "createdAt": "2026-12-05T18:28:20Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 140,
+              "body": "```suggestion\n   assumptions. Authors and WGs are encouraged to consider such experience when it is\n```",
+              "createdAt": "2026-12-05T18:30:57Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 127,
+              "body": "```suggestion\n   In general, a protocol specification should not be held up waiting for all operations and\n```",
+              "createdAt": "2026-12-05T18:31:53Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 141,
+              "body": "```suggestion\n   available.\n```",
+              "createdAt": "2026-12-05T18:32:19Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 142,
+              "body": "```suggestion\n```",
+              "createdAt": "2026-12-05T18:32:28Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 141,
+              "body": "I would be silent and focus on what it does rather than one what it doesn't",
+              "createdAt": "2026-12-05T18:33:28Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 222,
+              "body": "```suggestion\n   Internet-Draft revisions can identify relevant questions and deployment assumptions.\n```",
+              "createdAt": "2026-12-05T18:35:35Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 225,
+              "body": "```suggestion\n   the topics identified in this document that are relevant to the protocol and its\n```",
+              "createdAt": "2026-12-05T18:36:24Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 226,
+              "body": "```suggestion\n   intended deployment environment. The section does not need to address every topic or explain\n```",
+              "createdAt": "2026-12-05T18:36:49Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 285,
+              "body": "```suggestion\n  It does not need to detail configuration parameters or management interfaces\n```",
+              "createdAt": "2026-12-05T18:38:51Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 300,
+              "body": "```suggestion\n- Add an \"Operational Considerations Checklist\" appendix ({{sec-checklist}}) with questions to help authors and WGs identify relevant topics\n```",
+              "createdAt": "2026-12-05T18:39:16Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 303,
+              "body": "```suggestion\n- Encourage authors to use an \"Operational Considerations\" section when it is useful for documenting relevant operational and management analysis, without requiring a particular boilerplate.\n```\n\nOtherwise, the sentence is contradicting itself",
+              "createdAt": "2026-12-05T18:40:09Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 432,
+              "body": "```suggestion\nWGs identify operational and management topics relevant to a\n```",
+              "createdAt": "2026-12-05T18:42:26Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 450,
+              "body": "```suggestion\n- Would a dedicated \"Operational Considerations\" section help readers find relevant analysis? If included, is it placed before Security Considerations? ({{sec-oper-manag-considerations}}, {{sec-placement-sec}})\n```",
+              "createdAt": "2026-12-05T18:43:09Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            },
+            {
+              "originalPosition": 332,
+              "body": "```suggestion\nsupport the objective in {{?BCP88}} of mitigating pervasive\n```",
+              "createdAt": "2026-12-05T18:44:31Z",
+              "updatedAt": "2026-12-05T18:45:09Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABceC1Qg",
+          "commit": {
+            "abbreviatedOid": "53bcea4"
+          },
+          "author": "cpignata",
+          "authorAssociation": "COLLABORATOR",
+          "state": "CHANGES_REQUESTED",
+          "body": "",
+          "createdAt": "2026-12-05T19:43:54Z",
+          "updatedAt": "2026-12-05T19:53:05Z",
+          "comments": [
+            {
+              "originalPosition": 142,
+              "body": "```suggestion\n```",
+              "createdAt": "2026-12-05T19:43:54Z",
+              "updatedAt": "2026-12-05T19:53:06Z"
+            },
+            {
+              "originalPosition": 415,
+              "body": "I would add this back -- dog food and all... \n\nHere's n approach:\n\n```\n# Operational Considerations {#sec-oper-mgmt-consid}\n\nThis document provides guidelines for operational and management \nconsiderations in protocol design. While it does not define a New \nProtocol or Protocol Extension, the principles it describes apply to \nits own evolution: future revisions should consider whether guidance \nremains aligned with deployment practice, whether examples reflect \ncurrent operational environments, and whether the checklist in \n{{sec-checklist}} continues to cover relevant topics. Implementers \nand operators of this guidance (i.e., Working Groups and document \nauthors) are the intended audience for these self-referential \nconsiderations.\n```",
+              "createdAt": "2026-12-05T19:50:45Z",
+              "updatedAt": "2026-12-05T19:53:06Z"
+            },
+            {
+              "originalPosition": 336,
+              "body": "Some balance? Is this a potential substitute for the para that follows?\n\n\"At the same time, operators have legitimate needs for diagnostics, incident response, and security monitoring. Protocol Designers are encouraged to identify mechanisms that address those needs in ways that are consistent with the protocol's security and privacy objectives, recognizing that different deployment environments involve different trust relationships and constraints.\"",
+              "createdAt": "2026-12-05T19:52:59Z",
+              "updatedAt": "2026-12-05T19:53:06Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "id": "PR_kwDOOWPBqs8AAAABUcHBFw",
+      "title": "broken formatting",
+      "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/277",
+      "state": "MERGED",
+      "author": "boucadair",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "as this renders as follows: \r\n\r\n>    *  Information Model: An abstraction and representation of the\r\n>       entities in a managed environment, their properties, attributes\r\n>       and operations, and the way that they relate to each other.  The\r\n>       model is independent of any specific software usage, protocol, or\r\n>       platform [RFC3444].  See Sections 5.2 and 5.3.1 for further\r\n>       discussion of Information Models.\r\n> \r\n>       -  Management Considerations: Considerations concerning the use of\r\n>          management technologies, including management protocols and the\r\n>          design of management Data Models, to manage a protocol or its\r\n>          implementation.",
+      "createdAt": "2026-12-05T18:57:59Z",
+      "updatedAt": "2026-12-05T19:14:09Z",
+      "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "baseRefName": "main",
+      "baseRefOid": "2a1c6b294c6ddc68eeec6f18f565dbf6f9e7d690",
+      "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "headRefName": "boucadair-patch-1",
+      "headRefOid": "565235e1b4f2329eacb462862beccc0ee3ec7767",
+      "closedAt": "2026-12-05T19:14:07Z",
+      "mergedAt": "2026-12-05T19:14:07Z",
+      "mergedBy": "xorrkaz",
+      "mergeCommit": {
+        "oid": "6d5480ad76eb7148fc0bdd6861478b6c0bc2b191"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcd7W6w",
+          "commit": {
+            "abbreviatedOid": "565235e"
+          },
+          "author": "xorrkaz",
+          "authorAssociation": "MEMBER",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-05T19:13:49Z",
+          "updatedAt": "2026-12-05T19:13:49Z",
           "comments": []
         }
       ]
