@@ -7,14 +7,14 @@ Internet-Draft                                   Everything OPS & Arrcus
 Obsoletes: 5706 (if approved)                                  J. Clarke
 Updates: 2360 (if approved)                                        Cisco
 Intended status: Best Current Practice                         A. Farrel
-Expires: 8 June 2027                                  Old Dog Consulting
+Expires: 9 June 2027                                  Old Dog Consulting
                                                               S. Barguil
                                                                    Nokia
                                                             C. Pignataro
                                                     Blue Fern Consulting
                                                                  R. Chen
                                                                      ZTE
-                                                         5 December 2026
+                                                         6 December 2026
 
 
       Guidelines for Considering Operations and Management in IETF
@@ -55,7 +55,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 8 June 2027.
+   This Internet-Draft will expire on 9 June 2027.
 
 Copyright Notice
 
@@ -113,10 +113,11 @@ Table of Contents
    6.  Operational and Management Tooling Considerations
      6.1.  AI Tooling Considerations
    7.  IANA Considerations
-   8.  Security Considerations
-   9.  References
-     9.1.  Normative References
-     9.2.  Informative References
+   8.  Operational Considerations
+   9.  Security Considerations
+   10. References
+     10.1.  Normative References
+     10.2.  Informative References
    Appendix A.  Operational Considerations Checklist
      A.1.  Documenting Relevant Considerations
      A.2.  Operational Fit
@@ -1867,7 +1868,19 @@ Table of Contents
 
    This document does not have any IANA actions required.
 
-8.  Security Considerations
+8.  Operational Considerations
+
+   This document provides guidelines for operational and management
+   considerations in protocol design.  While it does not define a New
+   Protocol or Protocol Extension, the principles it describes apply to
+   its own evolution.  Future revisions should consider whether guidance
+   remains aligned with deployment practice, examples reflect current
+   operational environments, and the checklist in Appendix A continues
+   to cover relevant topics.  Implementers and operators of this
+   guidance (i.e., WGs and document authors) are the intended audience
+   for these self-referential considerations.
+
+9.  Security Considerations
 
    This document provides guidelines for Protocol Designers for
    considering manageability and operations.  It introduces no new
@@ -1876,9 +1889,9 @@ Table of Contents
    Extensions, such as monitoring, access control, and secure transport,
    should refer to Section 5.8.
 
-9.  References
+10.  References
 
-9.1.  Normative References
+10.1.  Normative References
 
    [BCP22]    Best Current Practice 22,
               <https://www.rfc-editor.org/info/bcp22>.
@@ -1905,7 +1918,7 @@ Table of Contents
               Management", RFC 9940, DOI 10.17487/RFC9940, April 2026,
               <https://www.rfc-editor.org/rfc/rfc9940>.
 
-9.2.  Informative References
+10.2.  Informative References
 
    [BCP47]    Best Current Practice 47,
               <https://www.rfc-editor.org/info/bcp47>.
