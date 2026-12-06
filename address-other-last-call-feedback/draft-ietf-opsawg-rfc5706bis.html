@@ -2086,13 +2086,7 @@ support the objective in <span>[<a href="#BCP88" class="cite xref">BCP88</a>]</s
 monitoring, which is an attack. Operational guidance should not require
 weakening those protections or restoring passive access to protected
 information.<a href="#section-4.5-4" class="pilcrow">¶</a></p>
-<p id="section-4.5-5">Protocol Designers are encouraged to consider diagnostics that are
-consistent with the protocol's security and privacy objectives, such as
-appropriately authorized endpoint telemetry or logging. Designs should
-consider data minimization, access control, retention, and the possibility
-that diagnostic data itself exposes sensitive information. The appropriate
-mechanisms depend on the deployment and trust relationships; operational
-needs do not imply unrestricted access to user traffic or endpoint data.<a href="#section-4.5-5" class="pilcrow">¶</a></p>
+<p id="section-4.5-5">At the same time, operators have legitimate needs for diagnostics, incident response, and security monitoring. Protocol Designers are encouraged to identify mechanisms that address those needs in ways that are consistent with the protocol's security and privacy objectives, recognizing that different deployment environments involve different trust relationships and constraints.<a href="#section-4.5-5" class="pilcrow">¶</a></p>
 <p id="section-4.5-6">Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. Indicators of compromise, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also <a href="#sec-oper-mgmt-tooling" class="auto internal xref">Section 6</a>).<a href="#section-4.5-6" class="pilcrow">¶</a></p>
 <p id="section-4.5-7">For further information on the security operations considerations discussed in this section, refer to <span>[<a href="#I-D.parsons-opsawg-security-operations" class="cite xref">I-D.parsons-opsawg-security-operations</a>]</span>.<a href="#section-4.5-7" class="pilcrow">¶</a></p>
 </section>

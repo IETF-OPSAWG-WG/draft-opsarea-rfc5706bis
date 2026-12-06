@@ -876,14 +876,12 @@ Table of Contents
    should not require weakening those protections or restoring passive
    access to protected information.
 
-   Protocol Designers are encouraged to consider diagnostics that are
-   consistent with the protocol's security and privacy objectives, such
-   as appropriately authorized endpoint telemetry or logging.  Designs
-   should consider data minimization, access control, retention, and the
-   possibility that diagnostic data itself exposes sensitive
-   information.  The appropriate mechanisms depend on the deployment and
-   trust relationships; operational needs do not imply unrestricted
-   access to user traffic or endpoint data.
+   At the same time, operators have legitimate needs for diagnostics,
+   incident response, and security monitoring.  Protocol Designers are
+   encouraged to identify mechanisms that address those needs in ways
+   that are consistent with the protocol's security and privacy
+   objectives, recognizing that different deployment environments
+   involve different trust relationships and constraints.
 
    Tooling needed by security operators should be considered when
    designing and deploying a New Protocol or Protocol Extension.
