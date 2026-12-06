@@ -1669,6 +1669,17 @@ DM         DM        DM     --> concrete/detailed model
 
    This document does not have any IANA actions required.
 
+#  Operational Considerations {#sec-oper-mgmt-consid}
+
+   This document provides guidelines for operational and management considerations
+   in protocol design.  While it does not define a New Protocol or Protocol Extension,
+   the principles it describes apply to its own evolution.  Future revisions should
+   consider whether guidance remains aligned with deployment practice, examples
+   reflect current operational environments, and the checklist in {{sec-checklist}}
+   continues to cover relevant topics.  Implementers and operators of this guidance
+   (i.e., WGs and document authors) are the intended audience for these self-referential
+   considerations.
+
 #  Security Considerations {#sec-security}
 
    This document provides guidelines for Protocol Designers for
