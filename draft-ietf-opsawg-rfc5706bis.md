@@ -390,6 +390,7 @@ contributor:
    the topics in this document that are relevant to the protocol and its
    intended environment. The section need not address every topic or explain
    every inapplicable item. Additional relevant topics may also be included.
+
    For convenience, a checklist is provided in {{sec-checklist}} to provides prompts for authors
    and WGs for guidance.
 
