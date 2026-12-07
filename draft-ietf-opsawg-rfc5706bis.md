@@ -944,7 +944,7 @@ Further discussion of Internationalization issues may be found in {{?BCP166}}.
 
    For example:
 
-   > {{I-D.ietf-opsawg-discardmodel}} defines an Information Model and specifies a
+   > {{?I-D.ietf-opsawg-discardmodel}} defines an Information Model and specifies a
    > corresponding YANG data model for packet discard reporting. It also includes a flow component which applies the same discard
    > classification at the flow level as at the device and interface levels, so that flow-level discard reporting (e.g., via IPFIX) can be directly correlated with device- and interface-level discard reporting.
 
