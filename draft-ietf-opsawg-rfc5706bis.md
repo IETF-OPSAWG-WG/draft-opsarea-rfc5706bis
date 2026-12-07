@@ -28,12 +28,12 @@ normative:
 informative:
   CHECKLIST:
     title: Operations and Management Review Checklist
-    date: 2025
+    date: 2026
     target: https://github.com/IETF-OPS-DIR/Review-Template/tree/main
 
   IETF-OPS-Dir:
     title: Ops Directorate (opsdir)
-    date: 2025
+    date: 2026
     target: https://datatracker.ietf.org/group/opsdir/about/
 
   PERFMETRDIR:
@@ -46,12 +46,12 @@ informative:
     title: IETF Hackathons
     author:
     - org: IETF
-    date: 2025-05-01
+    date: 2026
 
   SECOPS:
     target: https://niccs.cisa.gov/resources/glossary
     title: NICCS Glossary
-    date: 2025-08
+    date: 2026
 
   BCP186:
 
@@ -93,8 +93,8 @@ contributor:
    New Protocols and Protocol Extensions are best designed with due
    consideration of the functionality needed to operate and manage them.
    Retrofitting operations and management considerations is suboptimal.
-   The purpose of this document is to provide guidance to authors and
-   reviewers on what operational and management aspects should be
+   The purpose of this document is to provide guidance to authors
+   on what operational and management aspects should be
    addressed when writing documents in the IETF Stream that document a specification for New Protocols or Protocol Extensions or describe their use.
 
    This document obsoletes RFC 5706, replacing it completely and updating
@@ -171,7 +171,7 @@ contributor:
    within a network, regardless of whether a management protocol is in active use.
    Management considerations focus on the use of management technologies, such as
    management protocols and the design of management Data Models. Authors are encouraged
-   use a dedicated section to summarize relevant material and point to other
+   to use a dedicated section to summarize relevant material and point to other
    parts of the specification or supplementary guidance.
 
    Detailed operational guidance may be presented in a separate document.
@@ -179,24 +179,24 @@ contributor:
    a reference is normative only when the referenced material is necessary
    to understand or implement the specification or its required behavior.
    References to supplementary deployment advice or operational experience
-   may be informative. A separate document need not be completed before the
+   may be informative. A separate operational document need not be completed before the
    specification unless it provides a normative dependency.
 
 ## Audience {#sec-audience}
 
-   These guidelines help authors consider operations, management, and
+   The guidelines in this document help authors consider operations, management, and
    deployment in the environments for which a protocol is intended. Many
    examples reflect ISP, wide-area network, and datacenter operations; they
    are not a prescription to apply that management model to every protocol.
    Authors should consider which entities can configure, observe, or maintain
-   the system and which constraints are relevant, such as limited energy or
+   the system and which constraints are relevant such as limited energy or
    memory, intermittent connectivity, unattended operation, or the absence
    of a central network operator.
 
    An environment may use non-IETF management protocols or systems. These
    guidelines do not require replacing them with IETF mechanisms, defining
-   a formal Data Model or providing a management interface.
-   Authors are not expected to predict every deployment or supply expertise
+   a formal Data Model, or providing a specific management interface.
+   Authors are not expected to predict every deployment scenario or supply expertise
    they do not have. They can identify assumptions, limitations, and
    uncertainties that are reasonably foreseeable for the intended
    environment. A dedicated "Operational Considerations" section is one
@@ -245,8 +245,8 @@ contributor:
    need to be updated in the future, after further operational
    experience has been gained.
 
-   The Ops Directorate (OpsDir) can use this document to inform their reviews. A list of guidelines and a
-   checklist of questions to consider, which a reviewer can use to evaluate whether the protocol and
+   The Ops Directorate (OpsDir) {{IETF-OPS-Dir}} can use this document to inform their reviews. A list of guidelines and a
+   checklist of questions to consider, which a reviewer can use to evaluate whether a protocol and
    documentation address common operations and management needs, is provided in {{CHECKLIST}}.
 
    Similarly, the Performance Metrics Directorate {{PERFMETRDIR}} can use this document,
@@ -291,10 +291,10 @@ contributor:
       entities in a managed environment, their properties, attributes
       and operations, and the way that they relate to each other. The model is
       independent of any specific software usage, protocol,
-      or platform {{?RFC3444}}. See Sections {{<sec-interop}} and {{<sec-im-design}} for
+      or platform. See {{?RFC3444}} and Sections {{<sec-interop}} and {{<sec-im-design}} of this document for
       further discussion of Information Models.
 
-   * Management Considerations: Considerations concerning the use of
+* Management Considerations: Considerations concerning the use of
       management technologies, including management protocols and the design
       of management Data Models, to manage a protocol or its implementation.
 
@@ -306,9 +306,8 @@ contributor:
       workloads. In this document, the term is used generically to mean
       any managed entity implementing the protocol under consideration.
 
-* New Protocol and Protocol Extension: These terms are used in this document
-      to identify entirely new protocols, new versions of existing
-      protocols, and extensions to protocols.
+* New Protocol and Protocol Extension: An entirely new protocol, new version of an existing
+      protocol, or extension to a protocol.
       The application of New Protocols and Protocol Extensions to different
       scenarios, and their use in delivering services, procedures, mechanisms,
       or applications, falls within the scope of this definition.
@@ -391,8 +390,8 @@ contributor:
    the topics in this document that are relevant to the protocol and its
    intended environment. The section need not address every topic or explain
    every inapplicable item. Additional relevant topics may also be included.
-   The checklist in {{sec-checklist}} provides optional prompts for authors
-   and WGs.
+   For convenience, a checklist is provided in {{sec-checklist}} to provides prompts for authors
+   and WGs for guidance.
 
    What such a section contains depends on the case:
 
@@ -440,7 +439,7 @@ For example:
 
 ## Placement of the "Operational Considerations" Section {#sec-placement-sec}
 
-   When authors choose to include the section, it is recommended that it be
+   When authors choose to include the "Operational Considerations" section, it is recommended that it be
    placed immediately before the Security Considerations section.
    Reviewers interested in this section will find it easily, and this
    placement could simplify the development of tools to detect its
@@ -458,7 +457,7 @@ For example:
 
 - Encourage authors to use an "Operational Considerations" section when it is useful for documenting relevant operational and management analysis, without requiring a particular boilerplate.
 
-- Update the operational and manageability-related technologies to reflect over 15 years of advancements
+- Update the operational and manageability-related technologies to reflect over 15 years of advancements, in particular:
 
   - Provide focus and details on YANG-based standards, deprioritizing MIB Modules.
 
@@ -598,7 +597,7 @@ state during the transition.
 
 ##  Requirements on Other Protocols and Functional Components {#sec-other}
 
-   Protocol Designers should consider the requirements that the New
+   Protocol Designers should consider the requirements that a New
    Protocol might put on other protocols and functional components and
    should also document the requirements from other protocols and
    functional components that have been considered in designing the New
@@ -725,7 +724,7 @@ For example:
 
 New metrics may be required to assess traffic performance. Protocol Designers may refer to {{?RFC6390}} for guidelines for considering new performance metrics.
 
-Protocol Designers should account for MTU constraints when designing protocols that carry management traffic or measurement data, including any reduction in effective payload size introduced by tunnel or encapsulation overhead. {{?RFC8899}} specifies path MTU discovery for datagram transports, and {{Section 6.1 of ?RFC8900}} gives recommendations for protocol developers on avoiding reliance on IP fragmentation.
+Protocol Designers should account for MTU constraints when designing protocols that carry management traffic or measurement data, including any reduction in effective payload size introduced by tunnel or encapsulation overhead. {{?RFC8899}} specifies path MTU discovery for datagram transports while {{Section 6.1 of ?RFC8900}} gives recommendations for protocol developers on avoiding reliance on IP fragmentation.
 
 ## Impact on Security Operations {#sec-impact-secops}
 
@@ -781,7 +780,7 @@ For further information on the security operations considerations discussed in t
 
 ## Message Formats {#sec-messages}
 
-Where protocol specifications result in messages (such as errors or warnings) being carried as text strings or output for consumption by human operators, consideration should be given to making it possible for implementations to be configured so that the messages can be viewed in the local language. In such cases, it is helpful to transmit a specific message code (i.e., a number) along with the message text, and to include a language tag (as described in {{?BCP47}}) to enable correct identification and rendering in the appropriate language. Protocol specifications should not assume English as the default language.
+Where protocol specifications result in messages (such as errors or warnings) being carried as text strings or output for consumption by human operators, consideration should be given to making it possible for implementations to be configured so that the messages can be viewed in the local language. In such cases, it is helpful to transmit a specific message code (a number, typically) along with the message text, and to include a language tag (as described in {{?BCP47}}) to enable correct identification and rendering in the appropriate language. Protocol specifications should not assume English as the default language.
 
 Further discussion of Internationalization issues may be found in {{?BCP166}}.
 
@@ -838,7 +837,7 @@ Further discussion of Internationalization issues may be found in {{?BCP166}}.
    addresses this in a generic manner
    by allowing an operator to lock the configuration on multiple
    devices, perform the configuration settings/changes, check that they
-   are OK (undo if not), and then unlock the devices.
+   are validated (undo if not), and then unlock the devices.
 
    Techniques for debugging protocol interactions in a network must be
    part of the network management discussion. Implementation source
@@ -878,10 +877,10 @@ Further discussion of Internationalization issues may be found in {{?BCP166}}.
 ##  Available Management Technologies {#sec-mgmt-tech}
 
    The IETF provides several standardized management protocols suitable for
-   various operational purposes, for example as outlined in {{?RFC6632}}.
+   various operational purposes, for example, as outlined in {{?RFC6632}}.
    Note that SNMP is no longer recommended for configuration (read-write)
    operations.  Better programmatic alternatives are discussed
-   further in Section {{<sec-interop}}. This document formally deprecates the following recommendation from {{BCP22}}:
+   further in {{sec-interop}}. This document formally deprecates the following recommendation from {{BCP22}}:
 
    {: quote}
    > a MIB must be defined within the standard or in a companion document.
@@ -922,8 +921,8 @@ Further discussion of Internationalization issues may be found in {{?BCP166}}.
    interactions. This shift, as further elaborated in {{?RFC6632}}, emphasizes
    structured Data Models and programmatic interfaces to enhance automation and
    interoperability. Other protocols, such as IP Flow Information Export
-   (IPFIX) {{?RFC7011}} for flow accounting and syslog (System Logging
-   Protocol) {{?RFC5424}} for logging, continue to play specific roles in
+   (IPFIX) {{?RFC7011}} for flow accounting and System Logging
+   Protocol (syslog) {{?RFC5424}} for logging, continue to play specific roles in
    comprehensive network management.
 
    Interoperability must address both syntactic and semantic aspects. While syntactic variations
@@ -942,6 +941,12 @@ Further discussion of Internationalization issues may be found in {{?BCP166}}.
    semantic mapping. IMs are also beneficial for complex or numerous DMs. As illustrated in {{fig-im-dm}}, an
    IM serves as a conceptual blueprint for designers and operators, from which concrete DMs are derived
    for implementers. {{?RFC3444}} provides further guidance on distinguishing IMs from DMs.
+
+   For example:
+
+   > {{I-D.ietf-opsawg-discardmodel}} defines an Information Model and specifies a
+   > corresponding YANG data model for packet discard reporting. It also includes a flow component which applies the same discard
+   > classification at the flow level as at the device and interface levels, so that flow-level discard reporting (e.g., via IPFIX) can be directly correlated with device- and interface-level discard reporting.
 
 
 ~~~~ aasvg
@@ -1206,12 +1211,12 @@ DM         DM        DM     --> concrete/detailed model
    these counters cannot be compared effectively -- they are not
    interoperable counters.
 
-   How do you distinguish between faulty messages and good messages?
+   Authors should also consider the following:
 
-   Would some threshold-based mechanisms be usable to help determine
-   error conditions? Are notifications for all events needed, or
-   are there some "standard" notifications that could be used? Or can
-   relevant counters be polled as needed?
+   * How do you distinguish between faulty messages and good messages?
+   * Would some threshold-based mechanisms be usable to help determine error conditions?
+   * Are notifications for all events needed or are there some "standard" notifications that could be used?
+   * Can relevant counters be polled as needed?
 
    For example:
 
@@ -1261,8 +1266,8 @@ DM         DM        DM     --> concrete/detailed model
    parameters that need to be instrumented for a New Protocol or Protocol Extension, as well
    as default values and modes of operation.
 
-   What information should be maintained across reboots of the device,
-   or restarts of the management system?
+   A Protocol Designer should consider what information should be maintained across reboots of the device,
+   or restarts of the management system.
 
    "Requirements for Configuration Management of IP-based Networks"
     {{?RFC3139}} discusses requirements for configuration management, including
@@ -1417,19 +1422,19 @@ DM         DM        DM     --> concrete/detailed model
    Counter definitions should be unambiguous about what is included in
    the count and what is not included in the count.
 
-   Consider the expected behaviors for counters -- what is a reasonable
-   maximum value for expected usage? Should they stop counting at the
-   maximum value and retain it, or should they roll over?
+   A Protocol Designer should consider the expected behaviors for counters -- what is a reasonable
+   maximum value for expected usage and whether counters should stop counting at the
+   maximum value and retain it, or should they roll over.
    Guidance should explain how rollovers are detected, including multiple
    occurrences.
 
-   Consider whether multiple management applications will share a
-   counter; if so, then no one management application should be allowed
+   A Protocol Designer should consider whether multiple management applications will share a
+   counter. If so, then no one management application should be allowed
    to reset the value to zero since this will impact other applications.
 
-   Could events, such as hot-swapping a blade in a chassis, cause
-   discontinuities in counter? Does this make any difference in
-   evaluating the performance of a protocol?
+   Also, a Protocol Designer should consider whether events, such as hot-swapping a blade in a chassis, may cause
+   discontinuities in counter and whether it does make a difference in
+   evaluating the performance of a protocol.
 
    The protocol specification should clearly define any inherent
    limitations and describe expected behavior when those limits
@@ -1450,7 +1455,7 @@ DM         DM        DM     --> concrete/detailed model
 
 ###  Monitoring the Device {#sec-monitor-dev}
 
-   Consider whether device performance will be affected by the number of
+   Protocol Designers should consider whether device performance will be affected by the number of
    protocol entities being instantiated on the device. Designers of an
    Information Model should include information, accessible at runtime,
    about the maximum number of instances an implementation can support,
@@ -1460,26 +1465,26 @@ DM         DM        DM     --> concrete/detailed model
 
 ###  Monitoring the Network {#sec-monitor-net}
 
-   Consider whether network performance will be affected by the number
+   Protocol Designers should consider whether network performance will be affected by the number
    of protocol entities being deployed.
 
-   Consider the capability of determining the operational activity, such
+   Protocol Designers should consider the capability of determining the operational activity, such
    as the number of messages in and the messages out, the number of
    received messages rejected due to format Problems, and the expected
    behaviors when a malformed message is received.
 
-   What are the principal performance factors that need to be considered
+   Protocol Designers should identify what are the principal performance factors that need to be considered
    when measuring the operational performance of a network built using
-   the protocol? Is it important to measure setup times, end-to-end
-   connectivity, hop-by-hop connectivity, or network throughput?
+   the protocol and whether it is important to measure setup times, end-to-end
+   connectivity, hop-by-hop connectivity, or network throughput.
 
 ###  Monitoring the Service {#sec-monitor-svc}
 
-   What are the principal performance factors that need to be considered
-   when measuring the performance of a service using the protocol? Is
-   it important to measure application-specific throughput, client-server
+   Protocol Designers should consider what are the principal performance factors that need to be considered
+   when measuring the performance of a service using the protocol. Protocol Designers should assess
+   whether it important to measure application-specific throughput, client-server
    associations, end-to-end application quality, service interruptions,
-   or user experience (UX)?
+   or user experience (UX).
 
    Monitoring a service should first establish whether it delivers its
    intended function to the user. For example, monitoring a mail service
@@ -1641,7 +1646,9 @@ DM         DM        DM     --> concrete/detailed model
    With the increasing adoption of Artificial Intelligence (AI)
    in network operations, Protocol Designers
    must consider the implication such functions may have on New Protocols
-   and Protocol Extensions. AI
+   and Protocol Extensions.
+
+   AI
    models often require extensive and granular data for training and
    inference, requiring efficient, scalable, and secure mechanisms
    for telemetry, logging, and state information collection. Protocol Designers
