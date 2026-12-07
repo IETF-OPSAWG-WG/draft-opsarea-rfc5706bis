@@ -843,8 +843,8 @@ Further discussion of Internationalization issues may be found in {{?BCP166}}.
    Techniques for debugging protocol interactions in a network must be
    part of the network management discussion. Implementation source
    code should be debugged before ever being added to a network, so
-   asserts and memory dumps do not normally belong in management data
-   models. However, debugging on-the-wire interactions is a protocol
+   asserts and memory dumps do not normally belong in management Data
+   Models. However, debugging on-the-wire interactions is a protocol
    issue: while the messages can be seen by sniffing, it is enormously
    helpful if a protocol specification supports features that make
    debugging of network interactions and behaviors easier. There could
@@ -974,8 +974,8 @@ DM         DM        DM     --> concrete/detailed model
    configuration data and operational state, support for constraints and
    dependencies, and extensibility for evolving requirements. Its ability
    to represent relationships and dependencies in a structured and modular
-   way makes it an effective choice for defining management information
-   models.
+   way makes it an effective choice for defining management Information
+   Models.
 
    While an Information Model is typically described in English text
    (or sometimes the Unified Modeling Language (UML)) to define the conceptual
@@ -1008,8 +1008,8 @@ DM         DM        DM     --> concrete/detailed model
 
    What is typically difficult to work through are relationships between
    abstract objects. Ideally, an Information Model would describe the
-   relationships between the objects and concepts in the information
-   model.
+   relationships between the objects and concepts in the Information
+   Model.
 
    Is there always just one instance of this object or can there be
    multiple instances? Does this object relate to exactly one other
