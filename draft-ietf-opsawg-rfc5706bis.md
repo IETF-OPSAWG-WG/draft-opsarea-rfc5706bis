@@ -1640,7 +1640,7 @@ DM         DM        DM     --> concrete/detailed model
 
    With the increasing adoption of Artificial Intelligence (AI)
    in network operations, Protocol Designers
-   must consider the implications such functions may have on New Protocols
+   must consider the implications that such functions may have on New Protocols
    and Protocol Extensions. AI
    models often require extensive and granular data for training and
    inference, requiring efficient, scalable, and secure mechanisms
