@@ -741,7 +741,7 @@ Table of Contents
    The introduction of a New Protocol or Protocol Extension may have an
    impact on the operation of existing networks, as well as on the
    hosts, devices, and systems that implement or depend on the protocol.
-   As discussed in Section 2.1 of [RFC6709] major extensions may have
+   As discussed in Section 2.1 of [RFC6709], major extensions may have
    characteristics leading to a risk of operational problems.  Protocol
    Designers should outline such operational impacts (which may be
    positive), including scaling benefits or concerns, and interactions
@@ -873,7 +873,7 @@ Table of Contents
    Protocols such as QUIC [RFC9000], TLS 1.3 [RFC9846], Encrypted Client
    Hello [RFC9849], and DNS over HTTPS (DoH) [RFC8484] protect
    information that might otherwise be exposed to passive observation.
-   These protections support the objective in [BCP88] of mitigating
+   These protections support the objective in [BCP188] of mitigating
    pervasive monitoring, which is an attack.  Operational guidance
    should not require weakening those protections or restoring passive
    access to protected information.
@@ -895,12 +895,11 @@ Table of Contents
    rebuild such tooling would greatly reduce the effectiveness of
    security operators, so protocol extensibility should be considered.
    The absence of such tooling is not, by itself, a reason to delay
-   publication of the specification.  Indicators of compromise, and the
-   means to detect exploitation, tend to evolve only as operational
-   experience accumulates and as attacks emerge.  Detailed forensic and
-   tooling guidance may therefore be developed after the protocol is
-   specified and is expected to be refined over time (see also
-   Section 6).
+   publication of the specification.  IoCs, and the means to detect
+   exploitation, tend to evolve only as operational experience
+   accumulates and as attacks emerge.  Detailed forensic and tooling
+   guidance may therefore be developed after the protocol is specified
+   and is expected to be refined over time (see also Section 6).
 
    For further information on the security operations considerations
    discussed in this section, refer to
@@ -1009,8 +1008,8 @@ Table of Contents
    Techniques for debugging protocol interactions in a network must be
    part of the network management discussion.  Implementation source
    code should be debugged before ever being added to a network, so
-   asserts and memory dumps do not normally belong in management data
-   models.  However, debugging on-the-wire interactions is a protocol
+   asserts and memory dumps do not normally belong in management Data
+   Models.  However, debugging on-the-wire interactions is a protocol
    issue: while the messages can be seen by sniffing, it is enormously
    helpful if a protocol specification supports features that make
    debugging of network interactions and behaviors easier.  There could
@@ -1162,7 +1161,7 @@ Table of Contents
    dependencies, and extensibility for evolving requirements.  Its
    ability to represent relationships and dependencies in a structured
    and modular way makes it an effective choice for defining management
-   information models.
+   Information Models.
 
    While an Information Model is typically described in English text (or
    sometimes the Unified Modeling Language (UML)) to define the
@@ -1196,8 +1195,8 @@ Table of Contents
 
    What is typically difficult to work through are relationships between
    abstract objects.  Ideally, an Information Model would describe the
-   relationships between the objects and concepts in the information
-   model.
+   relationships between the objects and concepts in the Information
+   Model.
 
    Is there always just one instance of this object or can there be
    multiple instances?  Does this object relate to exactly one other
@@ -1866,14 +1865,13 @@ Table of Contents
 6.1.  AI Tooling Considerations
 
    With the increasing adoption of Artificial Intelligence (AI) in
-   network operations, Protocol Designers must consider the implication
-   such functions may have on New Protocols and Protocol Extensions.
-
-   AI models often require extensive and granular data for training and
-   inference, requiring efficient, scalable, and secure mechanisms for
-   telemetry, logging, and state information collection.  Protocol
-   Designers should anticipate that AI-powered management tools may
-   generate frequent and potentially aggressive querying patterns on
+   network operations, Protocol Designers must consider the implications
+   that such functions may have on New Protocols and Protocol
+   Extensions.  AI models often require extensive and granular data for
+   training and inference, requiring efficient, scalable, and secure
+   mechanisms for telemetry, logging, and state information collection.
+   Protocol Designers should anticipate that AI-powered management tools
+   may generate frequent and potentially aggressive querying patterns on
    network devices and controllers.  Protocols should provide Data
    Models and mechanisms that help control load from automated
    interactions.  Subscription-based mechanisms [RFC8639] [RFC8641] can
@@ -1955,14 +1953,6 @@ Table of Contents
               Languages", BCP 47, RFC 5646, DOI 10.17487/RFC5646,
               September 2009, <https://www.rfc-editor.org/info/rfc5646>.
 
-   [BCP88]    Best Current Practice 88,
-              <https://www.rfc-editor.org/info/bcp88>.
-              At the time of writing, this BCP comprises the following:
-
-              Schryver, V., "IANA Considerations for the Point-to-Point
-              Protocol (PPP)", BCP 88, RFC 3818, DOI 10.17487/RFC3818,
-              June 2004, <https://www.rfc-editor.org/info/rfc3818>.
-
    [BCP133]   Best Current Practice 133,
               <https://www.rfc-editor.org/info/bcp133>.
               At the time of writing, this BCP comprises the following:
@@ -1989,6 +1979,14 @@ Table of Contents
               on Filtering of IPv4 Packets Containing IPv4 Options",
               BCP 186, RFC 7126, DOI 10.17487/RFC7126, February 2014,
               <https://www.rfc-editor.org/info/rfc7126>.
+
+   [BCP188]   Best Current Practice 188,
+              <https://www.rfc-editor.org/info/bcp188>.
+              At the time of writing, this BCP comprises the following:
+
+              Farrell, S. and H. Tschofenig, "Pervasive Monitoring Is an
+              Attack", BCP 188, RFC 7258, DOI 10.17487/RFC7258, May
+              2014, <https://www.rfc-editor.org/info/rfc7258>.
 
    [CHECKLIST]
               "Operations and Management Review Checklist", 2026,
@@ -2618,7 +2616,7 @@ Acknowledgements
 
    The author of RFC 5706:  David Harrington
 
-   Acknowledgments from RFC 5706:  The following acknowledgments apply
+   Acknowledgements from RFC 5706:  The following acknowledgments apply
       to RFC 5706, the predecessor of this document.  Some individuals
       listed below as reviewers of RFC 5706 are now authors or
       contributors of this document.

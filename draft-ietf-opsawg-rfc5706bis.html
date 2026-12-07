@@ -1980,7 +1980,7 @@ state during the transition.
 <p id="section-4.4-1">The introduction of a New Protocol or Protocol Extension may
    have an impact on the operation of existing networks, as well as on the
    hosts, devices, and systems that implement or depend on the protocol.
-   As discussed in <span><a href="https://rfc-editor.org/rfc/rfc6709#section-2.1" class="relref">Section 2.1</a> of [<a href="#RFC6709" class="cite xref">RFC6709</a>]</span>
+   As discussed in <span><a href="https://rfc-editor.org/rfc/rfc6709#section-2.1" class="relref">Section 2.1</a> of [<a href="#RFC6709" class="cite xref">RFC6709</a>]</span>,
    major extensions may have characteristics leading to a risk of
    operational
    problems. Protocol
@@ -2079,12 +2079,12 @@ Consider the operators' requirement for digital forensics from the network or en
 <p id="section-4.5-4">Protocols such as QUIC <span>[<a href="#RFC9000" class="cite xref">RFC9000</a>]</span>, TLS 1.3 <span>[<a href="#RFC9846" class="cite xref">RFC9846</a>]</span>, Encrypted Client
 Hello <span>[<a href="#RFC9849" class="cite xref">RFC9849</a>]</span>, and DNS over HTTPS (DoH) <span>[<a href="#RFC8484" class="cite xref">RFC8484</a>]</span> protect information
 that might otherwise be exposed to passive observation. These protections
-support the objective in <span>[<a href="#BCP88" class="cite xref">BCP88</a>]</span> of mitigating pervasive
+support the objective in <span>[<a href="#BCP188" class="cite xref">BCP188</a>]</span> of mitigating pervasive
 monitoring, which is an attack. Operational guidance should not require
 weakening those protections or restoring passive access to protected
 information.<a href="#section-4.5-4" class="pilcrow">¶</a></p>
 <p id="section-4.5-5">At the same time, operators have legitimate needs for diagnostics, incident response, and security monitoring. Protocol Designers are encouraged to identify mechanisms that address those needs in ways that are consistent with the protocol's security and privacy objectives, recognizing that different deployment environments involve different trust relationships and constraints.<a href="#section-4.5-5" class="pilcrow">¶</a></p>
-<p id="section-4.5-6">Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. Indicators of compromise, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also <a href="#sec-oper-mgmt-tooling" class="auto internal xref">Section 6</a>).<a href="#section-4.5-6" class="pilcrow">¶</a></p>
+<p id="section-4.5-6">Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. IoCs, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also <a href="#sec-oper-mgmt-tooling" class="auto internal xref">Section 6</a>).<a href="#section-4.5-6" class="pilcrow">¶</a></p>
 <p id="section-4.5-7">For further information on the security operations considerations discussed in this section, refer to <span>[<a href="#I-D.parsons-opsawg-security-operations" class="cite xref">I-D.parsons-opsawg-security-operations</a>]</span>.<a href="#section-4.5-7" class="pilcrow">¶</a></p>
 </section>
 </div>
@@ -2189,8 +2189,8 @@ time scheduled, or event triggered?<a href="#section-5-4.4.1" class="pilcrow">¶
 <p id="section-5-8">Techniques for debugging protocol interactions in a network must be
    part of the network management discussion. Implementation source
    code should be debugged before ever being added to a network, so
-   asserts and memory dumps do not normally belong in management data
-   models. However, debugging on-the-wire interactions is a protocol
+   asserts and memory dumps do not normally belong in management Data
+   Models. However, debugging on-the-wire interactions is a protocol
    issue: while the messages can be seen by sniffing, it is enormously
    helpful if a protocol specification supports features that make
    debugging of network interactions and behaviors easier. There could
@@ -2351,8 +2351,8 @@ classification at the flow level as at the device and interface levels, so that 
    configuration data and operational state, support for constraints and
    dependencies, and extensibility for evolving requirements. Its ability
    to represent relationships and dependencies in a structured and modular
-   way makes it an effective choice for defining management information
-   models.<a href="#section-5.3-1" class="pilcrow">¶</a></p>
+   way makes it an effective choice for defining management Information
+   Models.<a href="#section-5.3-1" class="pilcrow">¶</a></p>
 <p id="section-5.3-2">While an Information Model is typically described in English text
    (or sometimes the Unified Modeling Language (UML)) to define the conceptual
    management requirements,
@@ -2380,8 +2380,8 @@ classification at the flow level as at the device and interface levels, so that 
    handled independently.<a href="#section-5.3-5" class="pilcrow">¶</a></p>
 <p id="section-5.3-6">What is typically difficult to work through are relationships between
    abstract objects. Ideally, an Information Model would describe the
-   relationships between the objects and concepts in the information
-   model.<a href="#section-5.3-6" class="pilcrow">¶</a></p>
+   relationships between the objects and concepts in the Information
+   Model.<a href="#section-5.3-6" class="pilcrow">¶</a></p>
 <p id="section-5.3-7">Is there always just one instance of this object or can there be
    multiple instances? Does this object relate to exactly one other
    object, or may it relate to multiple? When is it possible to change a
@@ -3084,9 +3084,8 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
         </h3>
 <p id="section-6.1-1">With the increasing adoption of Artificial Intelligence (AI)
    in network operations, Protocol Designers
-   must consider the implication such functions may have on New Protocols
-   and Protocol Extensions.<a href="#section-6.1-1" class="pilcrow">¶</a></p>
-<p id="section-6.1-2">AI
+   must consider the implications that such functions may have on New Protocols
+   and Protocol Extensions. AI
    models often require extensive and granular data for training and
    inference, requiring efficient, scalable, and secure mechanisms
    for telemetry, logging, and state information collection. Protocol Designers
@@ -3102,7 +3101,7 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
    account for data integrity and protection against adversarial attacks on
    management interfaces, including interactions with AI-based tools. These considerations
    are also relevant to Performance Management (Section <a href="#sec-perf-mgmt" class="auto internal xref">5.7</a>)
-   and Security Management (Section <a href="#sec-security-mgmt" class="auto internal xref">5.8</a>).<a href="#section-6.1-2" class="pilcrow">¶</a></p>
+   and Security Management (Section <a href="#sec-security-mgmt" class="auto internal xref">5.8</a>).<a href="#section-6.1-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 </section>
@@ -3197,14 +3196,6 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
             <span class="refAuthor">Phillips, A., Ed.</span> and <span class="refAuthor">M. Davis, Ed.</span>, <span class="refTitle">"Tags for Identifying Languages"</span>, <span class="seriesInfo">BCP 47</span>, <span class="seriesInfo">RFC 5646</span>, <span class="seriesInfo">DOI 10.17487/RFC5646</span>, <time datetime="2009-09" class="refDate">September 2009</time>, <span>&lt;<a href="https://www.rfc-editor.org/info/rfc5646">https://www.rfc-editor.org/info/rfc5646</a>&gt;</span>. </div>
 </dd>
 <dd class="break"></dd>
-<dt id="BCP88">[BCP88]</dt>
-        <dd>
-<div class="refInstance">Best Current Practice 88, <span>&lt;<a href="https://www.rfc-editor.org/info/bcp88">https://www.rfc-editor.org/info/bcp88</a>&gt;</span>.<br><span>At the time of writing, this BCP comprises the following:</span>
-</div>
-<div class="refInstance" id="RFC3818">
-            <span class="refAuthor">Schryver, V.</span>, <span class="refTitle">"IANA Considerations for the Point-to-Point Protocol (PPP)"</span>, <span class="seriesInfo">BCP 88</span>, <span class="seriesInfo">RFC 3818</span>, <span class="seriesInfo">DOI 10.17487/RFC3818</span>, <time datetime="2004-06" class="refDate">June 2004</time>, <span>&lt;<a href="https://www.rfc-editor.org/info/rfc3818">https://www.rfc-editor.org/info/rfc3818</a>&gt;</span>. </div>
-</dd>
-<dd class="break"></dd>
 <dt id="BCP133">[BCP133]</dt>
         <dd>
 <div class="refInstance">Best Current Practice 133, <span>&lt;<a href="https://www.rfc-editor.org/info/bcp133">https://www.rfc-editor.org/info/bcp133</a>&gt;</span>.<br><span>At the time of writing, this BCP comprises the following:</span>
@@ -3227,6 +3218,14 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
 </div>
 <div class="refInstance" id="RFC7126">
             <span class="refAuthor">Gont, F.</span>, <span class="refAuthor">Atkinson, R.</span>, and <span class="refAuthor">C. Pignataro</span>, <span class="refTitle">"Recommendations on Filtering of IPv4 Packets Containing IPv4 Options"</span>, <span class="seriesInfo">BCP 186</span>, <span class="seriesInfo">RFC 7126</span>, <span class="seriesInfo">DOI 10.17487/RFC7126</span>, <time datetime="2014-02" class="refDate">February 2014</time>, <span>&lt;<a href="https://www.rfc-editor.org/info/rfc7126">https://www.rfc-editor.org/info/rfc7126</a>&gt;</span>. </div>
+</dd>
+<dd class="break"></dd>
+<dt id="BCP188">[BCP188]</dt>
+        <dd>
+<div class="refInstance">Best Current Practice 188, <span>&lt;<a href="https://www.rfc-editor.org/info/bcp188">https://www.rfc-editor.org/info/bcp188</a>&gt;</span>.<br><span>At the time of writing, this BCP comprises the following:</span>
+</div>
+<div class="refInstance" id="RFC7258">
+            <span class="refAuthor">Farrell, S.</span> and <span class="refAuthor">H. Tschofenig</span>, <span class="refTitle">"Pervasive Monitoring Is an Attack"</span>, <span class="seriesInfo">BCP 188</span>, <span class="seriesInfo">RFC 7258</span>, <span class="seriesInfo">DOI 10.17487/RFC7258</span>, <time datetime="2014-05" class="refDate">May 2014</time>, <span>&lt;<a href="https://www.rfc-editor.org/info/rfc7258">https://www.rfc-editor.org/info/rfc7258</a>&gt;</span>. </div>
 </dd>
 <dd class="break"></dd>
 <dt id="CHECKLIST">[CHECKLIST]</dt>
@@ -3904,7 +3903,7 @@ whose efforts have helped to improve this document:<a href="#appendix-B-1" class
           <p id="appendix-B-4.2.1">David Harrington<a href="#appendix-B-4.2.1" class="pilcrow">¶</a></p>
 </dd>
         <dd class="break"></dd>
-<dt id="appendix-B-4.3">Acknowledgments from RFC 5706:</dt>
+<dt id="appendix-B-4.3">Acknowledgements from RFC 5706:</dt>
         <dd style="margin-left: 1.5em" id="appendix-B-4.4">
           <p id="appendix-B-4.4.1">The following acknowledgments apply to RFC 5706, the predecessor of this document. Some individuals listed below as reviewers of RFC 5706 are now authors or contributors of this document.<a href="#appendix-B-4.4.1" class="pilcrow">¶</a></p>
 </dd>
