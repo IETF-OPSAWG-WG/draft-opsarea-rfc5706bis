@@ -15,8 +15,8 @@
        New Protocols and Protocol Extensions are best designed with due
    consideration of the functionality needed to operate and manage them.
    Retrofitting operations and management considerations is suboptimal.
-   The purpose of this document is to provide guidance to authors and
-   reviewers on what operational and management aspects should be
+   The purpose of this document is to provide guidance to authors
+   on what operational and management aspects should be
    addressed when writing documents in the IETF Stream that document a specification for New Protocols or Protocol Extensions or describe their use. 
        This document obsoletes RFC 5706, replacing it completely and updating
    it with new operational and management techniques and mechanisms. It also
@@ -1124,8 +1124,8 @@ svg {
 <p id="section-abstract-1">New Protocols and Protocol Extensions are best designed with due
    consideration of the functionality needed to operate and manage them.
    Retrofitting operations and management considerations is suboptimal.
-   The purpose of this document is to provide guidance to authors and
-   reviewers on what operational and management aspects should be
+   The purpose of this document is to provide guidance to authors
+   on what operational and management aspects should be
    addressed when writing documents in the IETF Stream that document a specification for New Protocols or Protocol Extensions or describe their use.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
 <p id="section-abstract-2">This document obsoletes RFC 5706, replacing it completely and updating
    it with new operational and management techniques and mechanisms. It also
@@ -1440,14 +1440,14 @@ svg {
    within a network, regardless of whether a management protocol is in active use.
    Management considerations focus on the use of management technologies, such as
    management protocols and the design of management Data Models. Authors are encouraged
-   use a dedicated section to summarize relevant material and point to other
+   to use a dedicated section to summarize relevant material and point to other
    parts of the specification or supplementary guidance.<a href="#section-1.1-5" class="pilcrow">¶</a></p>
 <p id="section-1.1-6">Detailed operational guidance may be presented in a separate document.
    When a specification includes an overview or pointer to that guidance,
    a reference is normative only when the referenced material is necessary
    to understand or implement the specification or its required behavior.
    References to supplementary deployment advice or operational experience
-   may be informative. A separate document need not be completed before the
+   may be informative. A separate operational document need not be completed before the
    specification unless it provides a normative dependency.<a href="#section-1.1-6" class="pilcrow">¶</a></p>
 </section>
 </div>
@@ -1456,18 +1456,18 @@ svg {
         <h3 id="name-audience">
 <a href="#section-1.2" class="section-number selfRef">1.2. </a><a href="#name-audience" class="section-name selfRef">Audience</a>
         </h3>
-<p id="section-1.2-1">These guidelines help authors consider operations, management, and
+<p id="section-1.2-1">The guidelines in this document help authors consider operations, management, and
    deployment in the environments for which a protocol is intended. Many
    examples reflect ISP, wide-area network, and datacenter operations; they
    are not a prescription to apply that management model to every protocol.
    Authors should consider which entities can configure, observe, or maintain
-   the system and which constraints are relevant, such as limited energy or
+   the system and which constraints are relevant such as limited energy or
    memory, intermittent connectivity, unattended operation, or the absence
    of a central network operator.<a href="#section-1.2-1" class="pilcrow">¶</a></p>
 <p id="section-1.2-2">An environment may use non-IETF management protocols or systems. These
    guidelines do not require replacing them with IETF mechanisms, defining
-   a formal Data Model or providing a management interface.
-   Authors are not expected to predict every deployment or supply expertise
+   a formal Data Model, or providing a specific management interface.
+   Authors are not expected to predict every deployment scenario or supply expertise
    they do not have. They can identify assumptions, limitations, and
    uncertainties that are reasonably foreseeable for the intended
    environment. A dedicated "Operational Considerations" section is one
@@ -1509,8 +1509,8 @@ svg {
    should expect that considerations for operations and management may
    need to be updated in the future, after further operational
    experience has been gained.<a href="#section-1.2-8" class="pilcrow">¶</a></p>
-<p id="section-1.2-9">The Ops Directorate (OpsDir) can use this document to inform their reviews. A list of guidelines and a
-   checklist of questions to consider, which a reviewer can use to evaluate whether the protocol and
+<p id="section-1.2-9">The Ops Directorate (OpsDir) <span>[<a href="#IETF-OPS-Dir" class="cite xref">IETF-OPS-Dir</a>]</span> can use this document to inform their reviews. A list of guidelines and a
+   checklist of questions to consider, which a reviewer can use to evaluate whether a protocol and
    documentation address common operations and management needs, is provided in <span>[<a href="#CHECKLIST" class="cite xref">CHECKLIST</a>]</span>.<a href="#section-1.2-9" class="pilcrow">¶</a></p>
 <p id="section-1.2-10">Similarly, the Performance Metrics Directorate <span>[<a href="#PERFMETRDIR" class="cite xref">PERFMETRDIR</a>]</span> can use this document,
    together with the guidelines in <span>[<a href="#RFC6390" class="cite xref">RFC6390</a>]</span>, to inform reviews of the performance management aspects
@@ -1565,7 +1565,7 @@ svg {
     entities in a managed environment, their properties, attributes
     and operations, and the way that they relate to each other. The model is
     independent of any specific software usage, protocol,
-    or platform <span>[<a href="#RFC3444" class="cite xref">RFC3444</a>]</span>. See Sections <a href="#sec-interop" class="auto internal xref">5.2</a> and <a href="#sec-im-design" class="auto internal xref">5.3.1</a> for
+    or platform. See <span>[<a href="#RFC3444" class="cite xref">RFC3444</a>]</span> and Sections <a href="#sec-interop" class="auto internal xref">5.2</a> and <a href="#sec-im-design" class="auto internal xref">5.3.1</a> of this document for
     further discussion of Information Models.<a href="#section-2-2.6.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-2.7">
@@ -1583,9 +1583,8 @@ svg {
     any managed entity implementing the protocol under consideration.<a href="#section-2-2.8.1" class="pilcrow">¶</a></p>
 </li>
         <li class="normal" id="section-2-2.9">
-          <p id="section-2-2.9.1">New Protocol and Protocol Extension: These terms are used in this document
-    to identify entirely new protocols, new versions of existing
-    protocols, and extensions to protocols.
+          <p id="section-2-2.9.1">New Protocol and Protocol Extension: An entirely new protocol, new version of an existing
+    protocol, or extension to a protocol.
     The application of New Protocols and Protocol Extensions to different
     scenarios, and their use in delivering services, procedures, mechanisms,
     or applications, falls within the scope of this definition.<a href="#section-2-2.9.1" class="pilcrow">¶</a></p>
@@ -1686,58 +1685,58 @@ The broader concept of "operations and management" that is the
 <p id="section-3.1-4">Where an "Operational Considerations" section is included, it can discuss
    the topics in this document that are relevant to the protocol and its
    intended environment. The section need not address every topic or explain
-   every inapplicable item. Additional relevant topics may also be included.
-   The checklist in <a href="#sec-checklist" class="auto internal xref">Appendix A</a> provides optional prompts for authors
-   and WGs.<a href="#section-3.1-4" class="pilcrow">¶</a></p>
-<p id="section-3.1-5">What such a section contains depends on the case:<a href="#section-3.1-5" class="pilcrow">¶</a></p>
+   every inapplicable item. Additional relevant topics may also be included.<a href="#section-3.1-4" class="pilcrow">¶</a></p>
+<p id="section-3.1-5">For convenience, a checklist is provided in <a href="#sec-checklist" class="auto internal xref">Appendix A</a> to provides prompts for authors
+   and WGs for guidance.<a href="#section-3.1-5" class="pilcrow">¶</a></p>
+<p id="section-3.1-6">What such a section contains depends on the case:<a href="#section-3.1-6" class="pilcrow">¶</a></p>
 <ul class="normal">
-<li class="normal" id="section-3.1-6.1">
-            <p id="section-3.1-6.1.1">Where a New Protocol or Protocol Extension raises operational and
+<li class="normal" id="section-3.1-7.1">
+            <p id="section-3.1-7.1.1">Where a New Protocol or Protocol Extension raises operational and
 manageability considerations, authors can document relevant topics
-in the section or elsewhere in the specification.<a href="#section-3.1-6.1.1" class="pilcrow">¶</a></p>
+in the section or elsewhere in the specification.<a href="#section-3.1-7.1.1" class="pilcrow">¶</a></p>
 </li>
-          <li class="normal" id="section-3.1-6.2">
-            <p id="section-3.1-6.2.1">Authors may explain why a topic is not relevant when doing so helps
-readers understand a design choice or an otherwise plausible concern.<a href="#section-3.1-6.2.1" class="pilcrow">¶</a></p>
+          <li class="normal" id="section-3.1-7.2">
+            <p id="section-3.1-7.2.1">Authors may explain why a topic is not relevant when doing so helps
+readers understand a design choice or an otherwise plausible concern.<a href="#section-3.1-7.2.1" class="pilcrow">¶</a></p>
 </li>
-          <li class="normal" id="section-3.1-6.3">
-            <p id="section-3.1-6.3.1">Where the considerations are already described in other parts of the
+          <li class="normal" id="section-3.1-7.3">
+            <p id="section-3.1-7.3.1">Where the considerations are already described in other parts of the
 same document, a section can summarize them and point to the relevant
-sections rather than repeat the material.<a href="#section-3.1-6.3.1" class="pilcrow">¶</a></p>
+sections rather than repeat the material.<a href="#section-3.1-7.3.1" class="pilcrow">¶</a></p>
 </li>
-          <li class="normal" id="section-3.1-6.4">
-            <p id="section-3.1-6.4.1">Where supplementary considerations are presented in a separate
+          <li class="normal" id="section-3.1-7.4">
+            <p id="section-3.1-7.4.1">Where supplementary considerations are presented in a separate
 document, a section can provide a short overview and a reference
 classified according to whether the other document is necessary to
 understand or implement the specification, as described in
-<a href="#sec-this-doc" class="auto internal xref">Section 1.1</a>.<a href="#section-3.1-6.4.1" class="pilcrow">¶</a></p>
+<a href="#sec-this-doc" class="auto internal xref">Section 1.1</a>.<a href="#section-3.1-7.4.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
-<p id="section-3.1-7">Data Models (e.g., YANG) and other schema artifacts (JSON Schema, YAML,
+<p id="section-3.1-8">Data Models (e.g., YANG) and other schema artifacts (JSON Schema, YAML,
   CDDL, etc.) may be consumed separately from the RFCs that specify them.
   Authors are encouraged to document operational aspects in the artifact
   descriptions where appropriate. A dedicated section, if used, can provide
   a brief overview and point to that material without duplicating it. Merely
-  including a schema artifact does not imply a need for a separate section.<a href="#section-3.1-7" class="pilcrow">¶</a></p>
-<p id="section-3.1-8">For example:<a href="#section-3.1-8" class="pilcrow">¶</a></p>
+  including a schema artifact does not imply a need for a separate section.<a href="#section-3.1-8" class="pilcrow">¶</a></p>
+<p id="section-3.1-9">For example:<a href="#section-3.1-9" class="pilcrow">¶</a></p>
 <ul class="normal ulEmpty">
-<li class="normal ulEmpty" id="section-3.1-9.1">
-            <p id="section-3.1-9.1.1">Readers may refer to the following non-exhaustive list for examples of specifications, covering various areas,
+<li class="normal ulEmpty" id="section-3.1-10.1">
+            <p id="section-3.1-10.1.1">Readers may refer to the following non-exhaustive list for examples of specifications, covering various areas,
 with adequate documentation of operational considerations, including manageability: <span>[<a href="#RFC9953" class="cite xref">RFC9953</a>]</span>,
 <span>[<a href="#I-D.ietf-suit-mti" class="cite xref">I-D.ietf-suit-mti</a>]</span>, <span>[<a href="#RFC9937" class="cite xref">RFC9937</a>]</span>, <span>[<a href="#RFC7574" class="cite xref">RFC7574</a>]</span>, <span>[<a href="#RFC9877" class="cite xref">RFC9877</a>]</span>, and <span>[<a href="#RFC9552" class="cite xref">RFC9552</a>]</span>.
 Given the various available transport alternatives, <span>[<a href="#RFC9953" class="cite xref">RFC9953</a>]</span> discusses co-existence with
 those and clarifies some key deployment aspects such as redirection, forwarding loop prevention, and error handling.
 Also, <span>[<a href="#I-D.ietf-ippm-ioam-integrity-yang" class="cite xref">I-D.ietf-ippm-ioam-integrity-yang</a>]</span> is an example of a document that follows
-the above guidance by documenting operational aspects as part of the YANG module itself.<a href="#section-3.1-9.1.1" class="pilcrow">¶</a></p>
+the above guidance by documenting operational aspects as part of the YANG module itself.<a href="#section-3.1-10.1.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
-<p id="section-3.1-10">For architecture documents, a dedicated "Operational Considerations"
+<p id="section-3.1-11">For architecture documents, a dedicated "Operational Considerations"
   section may be useful when the architecture introduces operational
   assumptions or requirements for downstream protocol designs. If included,
   it can focus on the intended deployment environment, operational
   assumptions, impacts on existing practices, and high-level requirements.
   It need not detail configuration parameters or management interfaces
-  unless those are integral to the architecture.<a href="#section-3.1-10" class="pilcrow">¶</a></p>
+  unless those are integral to the architecture.<a href="#section-3.1-11" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-placement-sec">
@@ -1745,7 +1744,7 @@ the above guidance by documenting operational aspects as part of the YANG module
         <h3 id="name-placement-of-the-operationa">
 <a href="#section-3.2" class="section-number selfRef">3.2. </a><a href="#name-placement-of-the-operationa" class="section-name selfRef">Placement of the "Operational Considerations" Section</a>
         </h3>
-<p id="section-3.2-1">When authors choose to include the section, it is recommended that it be
+<p id="section-3.2-1">When authors choose to include the "Operational Considerations" section, it is recommended that it be
    placed immediately before the Security Considerations section.
    Reviewers interested in this section will find it easily, and this
    placement could simplify the development of tools to detect its
@@ -1775,7 +1774,7 @@ the above guidance by documenting operational aspects as part of the YANG module
             <p id="section-3.3-2.5.1">Encourage authors to use an "Operational Considerations" section when it is useful for documenting relevant operational and management analysis, without requiring a particular boilerplate.<a href="#section-3.3-2.5.1" class="pilcrow">¶</a></p>
 </li>
           <li class="normal" id="section-3.3-2.6">
-            <p id="section-3.3-2.6.1">Update the operational and manageability-related technologies to reflect over 15 years of advancements<a href="#section-3.3-2.6.1" class="pilcrow">¶</a></p>
+            <p id="section-3.3-2.6.1">Update the operational and manageability-related technologies to reflect over 15 years of advancements, in particular:<a href="#section-3.3-2.6.1" class="pilcrow">¶</a></p>
 <ul class="normal">
 <li class="normal" id="section-3.3-2.6.2.1">
                 <p id="section-3.3-2.6.2.1.1">Provide focus and details on YANG-based standards, deprioritizing MIB Modules.<a href="#section-3.3-2.6.2.1.1" class="pilcrow">¶</a></p>
@@ -1940,7 +1939,7 @@ state during the transition.
         <h3 id="name-requirements-on-other-proto">
 <a href="#section-4.3" class="section-number selfRef">4.3. </a><a href="#name-requirements-on-other-proto" class="section-name selfRef">Requirements on Other Protocols and Functional Components</a>
         </h3>
-<p id="section-4.3-1">Protocol Designers should consider the requirements that the New
+<p id="section-4.3-1">Protocol Designers should consider the requirements that a New
    Protocol might put on other protocols and functional components and
    should also document the requirements from other protocols and
    functional components that have been considered in designing the New
@@ -2065,7 +2064,7 @@ they may impose on the hardware forwarding path for traffic.<a href="#section-4.
 </li>
         </ul>
 <p id="section-4.4-12">New metrics may be required to assess traffic performance. Protocol Designers may refer to <span>[<a href="#RFC6390" class="cite xref">RFC6390</a>]</span> for guidelines for considering new performance metrics.<a href="#section-4.4-12" class="pilcrow">¶</a></p>
-<p id="section-4.4-13">Protocol Designers should account for MTU constraints when designing protocols that carry management traffic or measurement data, including any reduction in effective payload size introduced by tunnel or encapsulation overhead. <span>[<a href="#RFC8899" class="cite xref">RFC8899</a>]</span> specifies path MTU discovery for datagram transports, and <span><a href="https://rfc-editor.org/rfc/rfc8900#section-6.1" class="relref">Section 6.1</a> of [<a href="#RFC8900" class="cite xref">RFC8900</a>]</span> gives recommendations for protocol developers on avoiding reliance on IP fragmentation.<a href="#section-4.4-13" class="pilcrow">¶</a></p>
+<p id="section-4.4-13">Protocol Designers should account for MTU constraints when designing protocols that carry management traffic or measurement data, including any reduction in effective payload size introduced by tunnel or encapsulation overhead. <span>[<a href="#RFC8899" class="cite xref">RFC8899</a>]</span> specifies path MTU discovery for datagram transports while <span><a href="https://rfc-editor.org/rfc/rfc8900#section-6.1" class="relref">Section 6.1</a> of [<a href="#RFC8900" class="cite xref">RFC8900</a>]</span> gives recommendations for protocol developers on avoiding reliance on IP fragmentation.<a href="#section-4.4-13" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-impact-secops">
@@ -2123,7 +2122,7 @@ information.<a href="#section-4.5-4" class="pilcrow">¶</a></p>
         <h3 id="name-message-formats">
 <a href="#section-4.7" class="section-number selfRef">4.7. </a><a href="#name-message-formats" class="section-name selfRef">Message Formats</a>
         </h3>
-<p id="section-4.7-1">Where protocol specifications result in messages (such as errors or warnings) being carried as text strings or output for consumption by human operators, consideration should be given to making it possible for implementations to be configured so that the messages can be viewed in the local language. In such cases, it is helpful to transmit a specific message code (i.e., a number) along with the message text, and to include a language tag (as described in <span>[<a href="#BCP47" class="cite xref">BCP47</a>]</span>) to enable correct identification and rendering in the appropriate language. Protocol specifications should not assume English as the default language.<a href="#section-4.7-1" class="pilcrow">¶</a></p>
+<p id="section-4.7-1">Where protocol specifications result in messages (such as errors or warnings) being carried as text strings or output for consumption by human operators, consideration should be given to making it possible for implementations to be configured so that the messages can be viewed in the local language. In such cases, it is helpful to transmit a specific message code (a number, typically) along with the message text, and to include a language tag (as described in <span>[<a href="#BCP47" class="cite xref">BCP47</a>]</span>) to enable correct identification and rendering in the appropriate language. Protocol specifications should not assume English as the default language.<a href="#section-4.7-1" class="pilcrow">¶</a></p>
 <p id="section-4.7-2">Further discussion of Internationalization issues may be found in <span>[<a href="#BCP166" class="cite xref">BCP166</a>]</span>.<a href="#section-4.7-2" class="pilcrow">¶</a></p>
 </section>
 </div>
@@ -2186,7 +2185,7 @@ time scheduled, or event triggered?<a href="#section-5-4.4.1" class="pilcrow">¶
    addresses this in a generic manner
    by allowing an operator to lock the configuration on multiple
    devices, perform the configuration settings/changes, check that they
-   are OK (undo if not), and then unlock the devices.<a href="#section-5-7" class="pilcrow">¶</a></p>
+   are validated (undo if not), and then unlock the devices.<a href="#section-5-7" class="pilcrow">¶</a></p>
 <p id="section-5-8">Techniques for debugging protocol interactions in a network must be
    part of the network management discussion. Implementation source
    code should be debugged before ever being added to a network, so
@@ -2225,10 +2224,10 @@ time scheduled, or event triggered?<a href="#section-5-4.4.1" class="pilcrow">¶
 <a href="#section-5.1" class="section-number selfRef">5.1. </a><a href="#name-available-management-techno" class="section-name selfRef">Available Management Technologies</a>
         </h3>
 <p id="section-5.1-1">The IETF provides several standardized management protocols suitable for
-   various operational purposes, for example as outlined in <span>[<a href="#RFC6632" class="cite xref">RFC6632</a>]</span>.
+   various operational purposes, for example, as outlined in <span>[<a href="#RFC6632" class="cite xref">RFC6632</a>]</span>.
    Note that SNMP is no longer recommended for configuration (read-write)
    operations.  Better programmatic alternatives are discussed
-   further in Section <a href="#sec-interop" class="auto internal xref">5.2</a>. This document formally deprecates the following recommendation from <span>[<a href="#BCP22" class="cite xref">BCP22</a>]</span>:<a href="#section-5.1-1" class="pilcrow">¶</a></p>
+   further in <a href="#sec-interop" class="auto internal xref">Section 5.2</a>. This document formally deprecates the following recommendation from <span>[<a href="#BCP22" class="cite xref">BCP22</a>]</span>:<a href="#section-5.1-1" class="pilcrow">¶</a></p>
 <blockquote id="section-5.1-2">
           <p id="section-5.1-2.1">a MIB must be defined within the standard or in a companion document.<a href="#section-5.1-2.1" class="pilcrow">¶</a></p>
 </blockquote>
@@ -2269,8 +2268,8 @@ time scheduled, or event triggered?<a href="#section-5-4.4.1" class="pilcrow">¶
    interactions. This shift, as further elaborated in <span>[<a href="#RFC6632" class="cite xref">RFC6632</a>]</span>, emphasizes
    structured Data Models and programmatic interfaces to enhance automation and
    interoperability. Other protocols, such as IP Flow Information Export
-   (IPFIX) <span>[<a href="#RFC7011" class="cite xref">RFC7011</a>]</span> for flow accounting and syslog (System Logging
-   Protocol) <span>[<a href="#RFC5424" class="cite xref">RFC5424</a>]</span> for logging, continue to play specific roles in
+   (IPFIX) <span>[<a href="#RFC7011" class="cite xref">RFC7011</a>]</span> for flow accounting and System Logging
+   Protocol (syslog) <span>[<a href="#RFC5424" class="cite xref">RFC5424</a>]</span> for logging, continue to play specific roles in
    comprehensive network management.<a href="#section-5.2-3" class="pilcrow">¶</a></p>
 <p id="section-5.2-4">Interoperability must address both syntactic and semantic aspects. While syntactic variations
    across implementations can often be handled through adaptive processing, semantic differences pose a
@@ -2286,10 +2285,18 @@ time scheduled, or event triggered?<a href="#section-5-4.4.1" class="pilcrow">¶
    semantic mapping. IMs are also beneficial for complex or numerous DMs. As illustrated in <a href="#fig-im-dm" class="auto internal xref">Figure 1</a>, an
    IM serves as a conceptual blueprint for designers and operators, from which concrete DMs are derived
    for implementers. <span>[<a href="#RFC3444" class="cite xref">RFC3444</a>]</span> provides further guidance on distinguishing IMs from DMs.<a href="#section-5.2-6" class="pilcrow">¶</a></p>
+<p id="section-5.2-7">For example:<a href="#section-5.2-7" class="pilcrow">¶</a></p>
+<ul class="normal ulEmpty">
+<li class="normal ulEmpty" id="section-5.2-8.1">
+            <p id="section-5.2-8.1.1"><span>[<a href="#I-D.ietf-opsawg-discardmodel" class="cite xref">I-D.ietf-opsawg-discardmodel</a>]</span> defines an Information Model and specifies a
+corresponding YANG data model for packet discard reporting. It also includes a flow component which applies the same discard
+classification at the flow level as at the device and interface levels, so that flow-level discard reporting (e.g., via IPFIX) can be directly correlated with device- and interface-level discard reporting.<a href="#section-5.2-8.1.1" class="pilcrow">¶</a></p>
+</li>
+        </ul>
 <span id="name-information-models-ims-and-"></span><div id="fig-im-dm">
 <figure id="figure-1">
-          <div id="section-5.2-7.1">
-            <div class="alignCenter art-svg artwork" id="section-5.2-7.1.1">
+          <div id="section-5.2-9.1">
+            <div class="alignCenter art-svg artwork" id="section-5.2-9.1.1">
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" height="144" width="464" viewBox="0 0 464 144" class="diagram" text-anchor="middle" font-family="monospace" font-size="13px" stroke-linecap="round">
                 <path d="M 8,64 L 8,80" fill="none" stroke="black"></path>
                 <path d="M 96,48 L 96,80" fill="none" stroke="black"></path>
@@ -2315,19 +2322,19 @@ time scheduled, or event triggered?<a href="#section-5-4.4.1" class="pilcrow">¶
                   <text x="296" y="116">for</text>
                   <text x="364" y="116">implementers</text>
                 </g>
-              </svg><a href="#section-5.2-7.1.1" class="pilcrow">¶</a>
+              </svg><a href="#section-5.2-9.1.1" class="pilcrow">¶</a>
 </div>
 </div>
 <figcaption><a href="#figure-1" class="selfRef">Figure 1</a>:
 <a href="#name-information-models-ims-and-" class="selfRef">Information Models (IMs) and Data Models (DMs)</a>
           </figcaption></figure>
 </div>
-<p id="section-5.2-8">Protocol Designers must identify the essential operational, configuration, state, and statistical
+<p id="section-5.2-10">Protocol Designers must identify the essential operational, configuration, state, and statistical
    information required for effective monitoring, control, and troubleshooting of New Protocols or Protocol Extensions.
    This includes defining relevant parameters, performance metrics, error indicators,
-   and contextual data crucial for diagnostics and lifecycle management.<a href="#section-5.2-8" class="pilcrow">¶</a></p>
-<p id="section-5.2-9">To ensure interoperability, management protocol and Data Model standards should incorporate clear
-   compliance clauses, specifying the expected level of support.<a href="#section-5.2-9" class="pilcrow">¶</a></p>
+   and contextual data crucial for diagnostics and lifecycle management.<a href="#section-5.2-10" class="pilcrow">¶</a></p>
+<p id="section-5.2-11">To ensure interoperability, management protocol and Data Model standards should incorporate clear
+   compliance clauses, specifying the expected level of support.<a href="#section-5.2-11" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-mgmt-info">
@@ -2592,11 +2599,21 @@ the L3VPN Service Model (L3SM) <span>[<a href="#RFC8299" class="cite xref">RFC82
    counter provided by vendor B counts seven types of error conditions,
    these counters cannot be compared effectively -- they are not
    interoperable counters.<a href="#section-5.4.2-1" class="pilcrow">¶</a></p>
-<p id="section-5.4.2-2">How do you distinguish between faulty messages and good messages?<a href="#section-5.4.2-2" class="pilcrow">¶</a></p>
-<p id="section-5.4.2-3">Would some threshold-based mechanisms be usable to help determine
-   error conditions? Are notifications for all events needed, or
-   are there some "standard" notifications that could be used? Or can
-   relevant counters be polled as needed?<a href="#section-5.4.2-3" class="pilcrow">¶</a></p>
+<p id="section-5.4.2-2">Authors should also consider the following:<a href="#section-5.4.2-2" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-5.4.2-3.1">
+              <p id="section-5.4.2-3.1.1">How do you distinguish between faulty messages and good messages?<a href="#section-5.4.2-3.1.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-5.4.2-3.2">
+              <p id="section-5.4.2-3.2.1">Would some threshold-based mechanisms be usable to help determine error conditions?<a href="#section-5.4.2-3.2.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-5.4.2-3.3">
+              <p id="section-5.4.2-3.3.1">Are notifications for all events needed or are there some "standard" notifications that could be used?<a href="#section-5.4.2-3.3.1" class="pilcrow">¶</a></p>
+</li>
+            <li class="normal" id="section-5.4.2-3.4">
+              <p id="section-5.4.2-3.4.1">Can relevant counters be polled as needed?<a href="#section-5.4.2-3.4.1" class="pilcrow">¶</a></p>
+</li>
+          </ul>
 <p id="section-5.4.2-4">For example:<a href="#section-5.4.2-4" class="pilcrow">¶</a></p>
 <ul class="normal ulEmpty">
 <li class="normal ulEmpty" id="section-5.4.2-5.1">
@@ -2662,8 +2679,8 @@ the L3VPN Service Model (L3SM) <span>[<a href="#RFC8299" class="cite xref">RFC82
 <p id="section-5.5-2">A Protocol Designer should document the basic configuration
    parameters that need to be instrumented for a New Protocol or Protocol Extension, as well
    as default values and modes of operation.<a href="#section-5.5-2" class="pilcrow">¶</a></p>
-<p id="section-5.5-3">What information should be maintained across reboots of the device,
-   or restarts of the management system?<a href="#section-5.5-3" class="pilcrow">¶</a></p>
+<p id="section-5.5-3">A Protocol Designer should consider what information should be maintained across reboots of the device,
+   or restarts of the management system.<a href="#section-5.5-3" class="pilcrow">¶</a></p>
 <p id="section-5.5-4">"Requirements for Configuration Management of IP-based Networks"
     <span>[<a href="#RFC3139" class="cite xref">RFC3139</a>]</span> discusses requirements for configuration management, including
     discussion of different levels of management, high-level policies,
@@ -2812,17 +2829,17 @@ the L3VPN Service Model (L3SM) <span>[<a href="#RFC8299" class="cite xref">RFC82
    from the troubleshooting point of view.<a href="#section-5.7.1-2" class="pilcrow">¶</a></p>
 <p id="section-5.7.1-3">Counter definitions should be unambiguous about what is included in
    the count and what is not included in the count.<a href="#section-5.7.1-3" class="pilcrow">¶</a></p>
-<p id="section-5.7.1-4">Consider the expected behaviors for counters -- what is a reasonable
-   maximum value for expected usage? Should they stop counting at the
-   maximum value and retain it, or should they roll over?
+<p id="section-5.7.1-4">A Protocol Designer should consider the expected behaviors for counters -- what is a reasonable
+   maximum value for expected usage and whether counters should stop counting at the
+   maximum value and retain it, or should they roll over.
    Guidance should explain how rollovers are detected, including multiple
    occurrences.<a href="#section-5.7.1-4" class="pilcrow">¶</a></p>
-<p id="section-5.7.1-5">Consider whether multiple management applications will share a
-   counter; if so, then no one management application should be allowed
+<p id="section-5.7.1-5">A Protocol Designer should consider whether multiple management applications will share a
+   counter. If so, then no one management application should be allowed
    to reset the value to zero since this will impact other applications.<a href="#section-5.7.1-5" class="pilcrow">¶</a></p>
-<p id="section-5.7.1-6">Could events, such as hot-swapping a blade in a chassis, cause
-   discontinuities in counter? Does this make any difference in
-   evaluating the performance of a protocol?<a href="#section-5.7.1-6" class="pilcrow">¶</a></p>
+<p id="section-5.7.1-6">Also, a Protocol Designer should consider whether events, such as hot-swapping a blade in a chassis, may cause
+   discontinuities in counter and whether it does make a difference in
+   evaluating the performance of a protocol.<a href="#section-5.7.1-6" class="pilcrow">¶</a></p>
 <p id="section-5.7.1-7">The protocol specification should clearly define any inherent
    limitations and describe expected behavior when those limits
    are exceeded. These considerations should be made independently
@@ -2848,7 +2865,7 @@ the L3VPN Service Model (L3SM) <span>[<a href="#RFC8299" class="cite xref">RFC82
           <h4 id="name-monitoring-the-device">
 <a href="#section-5.7.2" class="section-number selfRef">5.7.2. </a><a href="#name-monitoring-the-device" class="section-name selfRef">Monitoring the Device</a>
           </h4>
-<p id="section-5.7.2-1">Consider whether device performance will be affected by the number of
+<p id="section-5.7.2-1">Protocol Designers should consider whether device performance will be affected by the number of
    protocol entities being instantiated on the device. Designers of an
    Information Model should include information, accessible at runtime,
    about the maximum number of instances an implementation can support,
@@ -2862,16 +2879,16 @@ the L3VPN Service Model (L3SM) <span>[<a href="#RFC8299" class="cite xref">RFC82
           <h4 id="name-monitoring-the-network">
 <a href="#section-5.7.3" class="section-number selfRef">5.7.3. </a><a href="#name-monitoring-the-network" class="section-name selfRef">Monitoring the Network</a>
           </h4>
-<p id="section-5.7.3-1">Consider whether network performance will be affected by the number
+<p id="section-5.7.3-1">Protocol Designers should consider whether network performance will be affected by the number
    of protocol entities being deployed.<a href="#section-5.7.3-1" class="pilcrow">¶</a></p>
-<p id="section-5.7.3-2">Consider the capability of determining the operational activity, such
+<p id="section-5.7.3-2">Protocol Designers should consider the capability of determining the operational activity, such
    as the number of messages in and the messages out, the number of
    received messages rejected due to format Problems, and the expected
    behaviors when a malformed message is received.<a href="#section-5.7.3-2" class="pilcrow">¶</a></p>
-<p id="section-5.7.3-3">What are the principal performance factors that need to be considered
+<p id="section-5.7.3-3">Protocol Designers should identify what are the principal performance factors that need to be considered
    when measuring the operational performance of a network built using
-   the protocol? Is it important to measure setup times, end-to-end
-   connectivity, hop-by-hop connectivity, or network throughput?<a href="#section-5.7.3-3" class="pilcrow">¶</a></p>
+   the protocol and whether it is important to measure setup times, end-to-end
+   connectivity, hop-by-hop connectivity, or network throughput.<a href="#section-5.7.3-3" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-monitor-svc">
@@ -2879,11 +2896,11 @@ the L3VPN Service Model (L3SM) <span>[<a href="#RFC8299" class="cite xref">RFC82
           <h4 id="name-monitoring-the-service">
 <a href="#section-5.7.4" class="section-number selfRef">5.7.4. </a><a href="#name-monitoring-the-service" class="section-name selfRef">Monitoring the Service</a>
           </h4>
-<p id="section-5.7.4-1">What are the principal performance factors that need to be considered
-   when measuring the performance of a service using the protocol? Is
-   it important to measure application-specific throughput, client-server
+<p id="section-5.7.4-1">Protocol Designers should consider what are the principal performance factors that need to be considered
+   when measuring the performance of a service using the protocol. Protocol Designers should assess
+   whether it important to measure application-specific throughput, client-server
    associations, end-to-end application quality, service interruptions,
-   or user experience (UX)?<a href="#section-5.7.4-1" class="pilcrow">¶</a></p>
+   or user experience (UX).<a href="#section-5.7.4-1" class="pilcrow">¶</a></p>
 <p id="section-5.7.4-2">Monitoring a service should first establish whether it delivers its
    intended function to the user. For example, monitoring a mail service
    should check whether mail is delivered, not only whether connections
@@ -3068,7 +3085,8 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
 <p id="section-6.1-1">With the increasing adoption of Artificial Intelligence (AI)
    in network operations, Protocol Designers
    must consider the implication such functions may have on New Protocols
-   and Protocol Extensions. AI
+   and Protocol Extensions.<a href="#section-6.1-1" class="pilcrow">¶</a></p>
+<p id="section-6.1-2">AI
    models often require extensive and granular data for training and
    inference, requiring efficient, scalable, and secure mechanisms
    for telemetry, logging, and state information collection. Protocol Designers
@@ -3084,7 +3102,7 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
    account for data integrity and protection against adversarial attacks on
    management interfaces, including interactions with AI-based tools. These considerations
    are also relevant to Performance Management (Section <a href="#sec-perf-mgmt" class="auto internal xref">5.7</a>)
-   and Security Management (Section <a href="#sec-security-mgmt" class="auto internal xref">5.8</a>).<a href="#section-6.1-1" class="pilcrow">¶</a></p>
+   and Security Management (Section <a href="#sec-security-mgmt" class="auto internal xref">5.8</a>).<a href="#section-6.1-2" class="pilcrow">¶</a></p>
 </section>
 </div>
 </section>
@@ -3213,7 +3231,7 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
 <dd class="break"></dd>
 <dt id="CHECKLIST">[CHECKLIST]</dt>
         <dd>
-<span class="refTitle">"Operations and Management Review Checklist"</span>, <time datetime="2025" class="refDate">2025</time>, <span>&lt;<a href="https://github.com/IETF-OPS-DIR/Review-Template/tree/main">https://github.com/IETF-OPS-DIR/Review-Template/tree/main</a>&gt;</span>. </dd>
+<span class="refTitle">"Operations and Management Review Checklist"</span>, <time datetime="2026" class="refDate">2026</time>, <span>&lt;<a href="https://github.com/IETF-OPS-DIR/Review-Template/tree/main">https://github.com/IETF-OPS-DIR/Review-Template/tree/main</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="I-D.ietf-ippm-ioam-integrity-yang">[I-D.ietf-ippm-ioam-integrity-yang]</dt>
         <dd>
@@ -3222,6 +3240,10 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
 <dt id="I-D.ietf-nmop-network-incident-yang">[I-D.ietf-nmop-network-incident-yang]</dt>
         <dd>
 <span class="refAuthor">Hu, T.</span>, <span class="refAuthor">Contreras, L. M.</span>, <span class="refAuthor">Wu, Q.</span>, <span class="refAuthor">Davis, N.</span>, and <span class="refAuthor">C. Feng</span>, <span class="refTitle">"A YANG Data Model for Network Incident Management"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-nmop-network-incident-yang-20</span>, <time datetime="2026-10-16" class="refDate">16 October 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-nmop-network-incident-yang-20">https://datatracker.ietf.org/doc/html/draft-ietf-nmop-network-incident-yang-20</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="I-D.ietf-opsawg-discardmodel">[I-D.ietf-opsawg-discardmodel]</dt>
+        <dd>
+<span class="refAuthor">Evans, J.</span>, <span class="refAuthor">Pylypenko, O.</span>, <span class="refAuthor">Haas, J.</span>, <span class="refAuthor">Kadosh, A.</span>, and <span class="refAuthor">M. Boucadair</span>, <span class="refTitle">"Information and Data Models for Packet Discard Reporting"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-ietf-opsawg-discardmodel-16</span>, <time datetime="2026-07-30" class="refDate">30 July 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-discardmodel-16">https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-discardmodel-16</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="I-D.ietf-quic-qlog-main-schema">[I-D.ietf-quic-qlog-main-schema]</dt>
         <dd>
@@ -3237,11 +3259,11 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
 <dd class="break"></dd>
 <dt id="IETF-HACKATHONS">[IETF-HACKATHONS]</dt>
         <dd>
-<span class="refAuthor">IETF</span>, <span class="refTitle">"IETF Hackathons"</span>, <time datetime="2025-05-01" class="refDate">1 May 2025</time>, <span>&lt;<a href="https://www.ietf.org/meeting/hackathons/">https://www.ietf.org/meeting/hackathons/</a>&gt;</span>. </dd>
+<span class="refAuthor">IETF</span>, <span class="refTitle">"IETF Hackathons"</span>, <time datetime="2026" class="refDate">2026</time>, <span>&lt;<a href="https://www.ietf.org/meeting/hackathons/">https://www.ietf.org/meeting/hackathons/</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="IETF-OPS-Dir">[IETF-OPS-Dir]</dt>
         <dd>
-<span class="refTitle">"Ops Directorate (opsdir)"</span>, <time datetime="2025" class="refDate">2025</time>, <span>&lt;<a href="https://datatracker.ietf.org/group/opsdir/about/">https://datatracker.ietf.org/group/opsdir/about/</a>&gt;</span>. </dd>
+<span class="refTitle">"Ops Directorate (opsdir)"</span>, <time datetime="2026" class="refDate">2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/group/opsdir/about/">https://datatracker.ietf.org/group/opsdir/about/</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="NEMOPS">[NEMOPS]</dt>
         <dd>
@@ -3501,7 +3523,7 @@ and extend the tools to meet their specific needs.<a href="#section-6-4.5.1" cla
 <dd class="break"></dd>
 <dt id="SECOPS">[SECOPS]</dt>
       <dd>
-<span class="refTitle">"NICCS Glossary"</span>, <time datetime="2025-08" class="refDate">August 2025</time>, <span>&lt;<a href="https://niccs.cisa.gov/resources/glossary">https://niccs.cisa.gov/resources/glossary</a>&gt;</span>. </dd>
+<span class="refTitle">"NICCS Glossary"</span>, <time datetime="2026" class="refDate">2026</time>, <span>&lt;<a href="https://niccs.cisa.gov/resources/glossary">https://niccs.cisa.gov/resources/glossary</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 </dl>
 </section>
