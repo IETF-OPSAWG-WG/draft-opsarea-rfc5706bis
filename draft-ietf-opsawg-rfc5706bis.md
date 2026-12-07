@@ -171,7 +171,7 @@ contributor:
    within a network, regardless of whether a management protocol is in active use.
    Management considerations focus on the use of management technologies, such as
    management protocols and the design of management Data Models. Authors are encouraged
-   use a dedicated section to summarize relevant material and point to other
+   to use a dedicated section to summarize relevant material and point to other
    parts of the specification or supplementary guidance.
 
    Detailed operational guidance may be presented in a separate document.
@@ -635,7 +635,7 @@ state during the transition.
    The introduction of a New Protocol or Protocol Extension may
    have an impact on the operation of existing networks, as well as on the
    hosts, devices, and systems that implement or depend on the protocol.
-   As discussed in {{Section 2.1 of ?RFC6709}}
+   As discussed in {{Section 2.1 of ?RFC6709}},
    major extensions may have characteristics leading to a risk of
    operational
    problems. Protocol
@@ -739,14 +739,14 @@ Consider the operators' requirement for digital forensics from the network or en
 Protocols such as QUIC {{?RFC9000}}, TLS 1.3 {{?RFC9846}}, Encrypted Client
 Hello {{?RFC9849}}, and DNS over HTTPS (DoH) {{?RFC8484}} protect information
 that might otherwise be exposed to passive observation. These protections
-support the objective in {{?BCP88}} of mitigating pervasive
+support the objective in {{?BCP188}} of mitigating pervasive
 monitoring, which is an attack. Operational guidance should not require
 weakening those protections or restoring passive access to protected
 information.
 
 At the same time, operators have legitimate needs for diagnostics, incident response, and security monitoring. Protocol Designers are encouraged to identify mechanisms that address those needs in ways that are consistent with the protocol's security and privacy objectives, recognizing that different deployment environments involve different trust relationships and constraints.
 
-Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. Indicators of compromise, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also {{sec-oper-mgmt-tooling}}).
+Tooling needed by security operators should be considered when designing and deploying a New Protocol or Protocol Extension. Operators may require new tooling or methods for managing network traffic in response to protocol changes to ensure consistent availability and performance of networks. Similarly, updating and augmenting existing forensic tools such as protocol dissectors is expected when a New Protocol is deployed, but having to completely rebuild such tooling would greatly reduce the effectiveness of security operators, so protocol extensibility should be considered. The absence of such tooling is not, by itself, a reason to delay publication of the specification. IoCs, and the means to detect exploitation, tend to evolve only as operational experience accumulates and as attacks emerge.  Detailed forensic and tooling guidance may therefore be developed after the protocol is specified and is expected to be refined over time (see also {{sec-oper-mgmt-tooling}}).
 
 For further information on the security operations considerations discussed in this section, refer to {{?I-D.parsons-opsawg-security-operations}}.
 
@@ -1428,7 +1428,7 @@ DM         DM        DM     --> concrete/detailed model
    to reset the value to zero since this will impact other applications.
 
    Could events, such as hot-swapping a blade in a chassis, cause
-   discontinuities in counter? Does this make any difference in
+   discontinuities in counters? Does this make any difference in
    evaluating the performance of a protocol?
 
    The protocol specification should clearly define any inherent
@@ -1640,7 +1640,7 @@ DM         DM        DM     --> concrete/detailed model
 
    With the increasing adoption of Artificial Intelligence (AI)
    in network operations, Protocol Designers
-   must consider the implication such functions may have on New Protocols
+   must consider the implications such functions may have on New Protocols
    and Protocol Extensions. AI
    models often require extensive and granular data for training and
    inference, requiring efficient, scalable, and secure mechanisms
@@ -1832,7 +1832,7 @@ Claude Opus was used to distill document content into {{sec-checklist}}.
 The author of RFC 5706:
 : David Harrington
 
-Acknowledgments from RFC 5706:
+Acknowledgements from RFC 5706:
 
 : The following acknowledgments apply to RFC 5706, the predecessor of this document. Some individuals listed below as reviewers of RFC 5706 are now authors or contributors of this document.
 
