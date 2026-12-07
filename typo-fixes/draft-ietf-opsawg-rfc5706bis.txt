@@ -26,11 +26,10 @@ Abstract
    New Protocols and Protocol Extensions are best designed with due
    consideration of the functionality needed to operate and manage them.
    Retrofitting operations and management considerations is suboptimal.
-   The purpose of this document is to provide guidance to authors and
-   reviewers on what operational and management aspects should be
-   addressed when writing documents in the IETF Stream that document a
-   specification for New Protocols or Protocol Extensions or describe
-   their use.
+   The purpose of this document is to provide guidance to authors on
+   what operational and management aspects should be addressed when
+   writing documents in the IETF Stream that document a specification
+   for New Protocols or Protocol Extensions or describe their use.
 
    This document obsoletes RFC 5706, replacing it completely and
    updating it with new operational and management techniques and
@@ -209,30 +208,31 @@ Table of Contents
    that guidance, a reference is normative only when the referenced
    material is necessary to understand or implement the specification or
    its required behavior.  References to supplementary deployment advice
-   or operational experience may be informative.  A separate document
-   need not be completed before the specification unless it provides a
-   normative dependency.
+   or operational experience may be informative.  A separate operational
+   document need not be completed before the specification unless it
+   provides a normative dependency.
 
 1.2.  Audience
 
-   These guidelines help authors consider operations, management, and
-   deployment in the environments for which a protocol is intended.
-   Many examples reflect ISP, wide-area network, and datacenter
-   operations; they are not a prescription to apply that management
-   model to every protocol.  Authors should consider which entities can
-   configure, observe, or maintain the system and which constraints are
-   relevant, such as limited energy or memory, intermittent
-   connectivity, unattended operation, or the absence of a central
-   network operator.
+   The guidelines in this document help authors consider operations,
+   management, and deployment in the environments for which a protocol
+   is intended.  Many examples reflect ISP, wide-area network, and
+   datacenter operations; they are not a prescription to apply that
+   management model to every protocol.  Authors should consider which
+   entities can configure, observe, or maintain the system and which
+   constraints are relevant such as limited energy or memory,
+   intermittent connectivity, unattended operation, or the absence of a
+   central network operator.
 
    An environment may use non-IETF management protocols or systems.
    These guidelines do not require replacing them with IETF mechanisms,
-   defining a formal Data Model or providing a management interface.
-   Authors are not expected to predict every deployment or supply
-   expertise they do not have.  They can identify assumptions,
-   limitations, and uncertainties that are reasonably foreseeable for
-   the intended environment.  A dedicated "Operational Considerations"
-   section is one optional way to record useful findings.
+   defining a formal Data Model, or providing a specific management
+   interface.  Authors are not expected to predict every deployment
+   scenario or supply expertise they do not have.  They can identify
+   assumptions, limitations, and uncertainties that are reasonably
+   foreseeable for the intended environment.  A dedicated "Operational
+   Considerations" section is one optional way to record useful
+   findings.
 
    Protocol Designers are encouraged to consider which operational and
    management needs are relevant to their protocol and how those needs
@@ -282,11 +282,11 @@ Table of Contents
    updated in the future, after further operational experience has been
    gained.
 
-   The Ops Directorate (OpsDir) can use this document to inform their
-   reviews.  A list of guidelines and a checklist of questions to
-   consider, which a reviewer can use to evaluate whether the protocol
-   and documentation address common operations and management needs, is
-   provided in [CHECKLIST].
+   The Ops Directorate (OpsDir) [IETF-OPS-Dir] can use this document to
+   inform their reviews.  A list of guidelines and a checklist of
+   questions to consider, which a reviewer can use to evaluate whether a
+   protocol and documentation address common operations and management
+   needs, is provided in [CHECKLIST].
 
    Similarly, the Performance Metrics Directorate [PERFMETRDIR] can use
    this document, together with the guidelines in [RFC6390], to inform
@@ -339,8 +339,8 @@ Table of Contents
       entities in a managed environment, their properties, attributes
       and operations, and the way that they relate to each other.  The
       model is independent of any specific software usage, protocol, or
-      platform [RFC3444].  See Sections 5.2 and 5.3.1 for further
-      discussion of Information Models.
+      platform.  See [RFC3444] and Sections 5.2 and 5.3.1 of this
+      document for further discussion of Information Models.
 
    *  Management Considerations: Considerations concerning the use of
       management technologies, including management protocols and the
@@ -356,12 +356,12 @@ Table of Contents
       the term is used generically to mean any managed entity
       implementing the protocol under consideration.
 
-   *  New Protocol and Protocol Extension: These terms are used in this
-      document to identify entirely new protocols, new versions of
-      existing protocols, and extensions to protocols.  The application
-      of New Protocols and Protocol Extensions to different scenarios,
-      and their use in delivering services, procedures, mechanisms, or
-      applications, falls within the scope of this definition.
+   *  New Protocol and Protocol Extension: An entirely new protocol, new
+      version of an existing protocol, or extension to a protocol.  The
+      application of New Protocols and Protocol Extensions to different
+      scenarios, and their use in delivering services, procedures,
+      mechanisms, or applications, falls within the scope of this
+      definition.
 
    *  OAM: Operations, Administration, and Maintenance [RFC6291]
       [RFC10014] is the term given to the combination of:
@@ -441,8 +441,10 @@ Table of Contents
    discuss the topics in this document that are relevant to the protocol
    and its intended environment.  The section need not address every
    topic or explain every inapplicable item.  Additional relevant topics
-   may also be included.  The checklist in Appendix A provides optional
-   prompts for authors and WGs.
+   may also be included.
+
+   For convenience, a checklist is provided in Appendix A to provides
+   prompts for authors and WGs for guidance.
 
    What such a section contains depends on the case:
 
@@ -496,11 +498,11 @@ Table of Contents
 
 3.2.  Placement of the "Operational Considerations" Section
 
-   When authors choose to include the section, it is recommended that it
-   be placed immediately before the Security Considerations section.
-   Reviewers interested in this section will find it easily, and this
-   placement could simplify the development of tools to detect its
-   presence.
+   When authors choose to include the "Operational Considerations"
+   section, it is recommended that it be placed immediately before the
+   Security Considerations section.  Reviewers interested in this
+   section will find it easily, and this placement could simplify the
+   development of tools to detect its presence.
 
 3.3.  Changes Since RFC 5706
 
@@ -524,7 +526,7 @@ Table of Contents
       management analysis, without requiring a particular boilerplate.
 
    *  Update the operational and manageability-related technologies to
-      reflect over 15 years of advancements
+      reflect over 15 years of advancements, in particular:
 
       -  Provide focus and details on YANG-based standards,
          deprioritizing MIB Modules.
@@ -694,7 +696,7 @@ Table of Contents
 
 4.3.  Requirements on Other Protocols and Functional Components
 
-   Protocol Designers should consider the requirements that the New
+   Protocol Designers should consider the requirements that a New
    Protocol might put on other protocols and functional components and
    should also document the requirements from other protocols and
    functional components that have been considered in designing the New
@@ -838,9 +840,9 @@ Table of Contents
    protocols that carry management traffic or measurement data,
    including any reduction in effective payload size introduced by
    tunnel or encapsulation overhead.  [RFC8899] specifies path MTU
-   discovery for datagram transports, and Section 6.1 of [RFC8900] gives
-   recommendations for protocol developers on avoiding reliance on IP
-   fragmentation.
+   discovery for datagram transports while Section 6.1 of [RFC8900]
+   gives recommendations for protocol developers on avoiding reliance on
+   IP fragmentation.
 
 4.5.  Impact on Security Operations
 
@@ -938,7 +940,7 @@ Table of Contents
    human operators, consideration should be given to making it possible
    for implementations to be configured so that the messages can be
    viewed in the local language.  In such cases, it is helpful to
-   transmit a specific message code (i.e., a number) along with the
+   transmit a specific message code (a number, typically) along with the
    message text, and to include a language tag (as described in [BCP47])
    to enable correct identification and rendering in the appropriate
    language.  Protocol specifications should not assume English as the
@@ -1000,8 +1002,8 @@ Table of Contents
    causes trouble.  Network Configuration Protocol (NETCONF) [RFC6241]
    addresses this in a generic manner by allowing an operator to lock
    the configuration on multiple devices, perform the configuration
-   settings/changes, check that they are OK (undo if not), and then
-   unlock the devices.
+   settings/changes, check that they are validated (undo if not), and
+   then unlock the devices.
 
    Techniques for debugging protocol interactions in a network must be
    part of the network management discussion.  Implementation source
@@ -1040,7 +1042,7 @@ Table of Contents
 5.1.  Available Management Technologies
 
    The IETF provides several standardized management protocols suitable
-   for various operational purposes, for example as outlined in
+   for various operational purposes, for example, as outlined in
    [RFC6632].  Note that SNMP is no longer recommended for configuration
    (read-write) operations.  Better programmatic alternatives are
    discussed further in Section 5.2.  This document formally deprecates
@@ -1088,8 +1090,8 @@ Table of Contents
    further elaborated in [RFC6632], emphasizes structured Data Models
    and programmatic interfaces to enhance automation and
    interoperability.  Other protocols, such as IP Flow Information
-   Export (IPFIX) [RFC7011] for flow accounting and syslog (System
-   Logging Protocol) [RFC5424] for logging, continue to play specific
+   Export (IPFIX) [RFC7011] for flow accounting and System Logging
+   Protocol (syslog) [RFC5424] for logging, continue to play specific
    roles in comprehensive network management.
 
    Interoperability must address both syntactic and semantic aspects.
@@ -1116,6 +1118,16 @@ Table of Contents
    an IM serves as a conceptual blueprint for designers and operators,
    from which concrete DMs are derived for implementers.  [RFC3444]
    provides further guidance on distinguishing IMs from DMs.
+
+   For example:
+
+      [I-D.ietf-opsawg-discardmodel] defines an Information Model and
+      specifies a corresponding YANG data model for packet discard
+      reporting.  It also includes a flow component which applies the
+      same discard classification at the flow level as at the device and
+      interface levels, so that flow-level discard reporting (e.g., via
+      IPFIX) can be directly correlated with device- and interface-level
+      discard reporting.
 
                     IM               --> conceptual/abstract model
                     |                    for designers & operators
@@ -1388,12 +1400,17 @@ Table of Contents
    these counters cannot be compared effectively -- they are not
    interoperable counters.
 
-   How do you distinguish between faulty messages and good messages?
+   Authors should also consider the following:
 
-   Would some threshold-based mechanisms be usable to help determine
-   error conditions?  Are notifications for all events needed, or are
-   there some "standard" notifications that could be used?  Or can
-   relevant counters be polled as needed?
+   *  How do you distinguish between faulty messages and good messages?
+
+   *  Would some threshold-based mechanisms be usable to help determine
+      error conditions?
+
+   *  Are notifications for all events needed or are there some
+      "standard" notifications that could be used?
+
+   *  Can relevant counters be polled as needed?
 
    For example:
 
@@ -1447,8 +1464,9 @@ Table of Contents
    parameters that need to be instrumented for a New Protocol or
    Protocol Extension, as well as default values and modes of operation.
 
-   What information should be maintained across reboots of the device,
-   or restarts of the management system?
+   A Protocol Designer should consider what information should be
+   maintained across reboots of the device, or restarts of the
+   management system.
 
    "Requirements for Configuration Management of IP-based Networks"
    [RFC3139] discusses requirements for configuration management,
@@ -1603,19 +1621,21 @@ Table of Contents
    Counter definitions should be unambiguous about what is included in
    the count and what is not included in the count.
 
-   Consider the expected behaviors for counters -- what is a reasonable
-   maximum value for expected usage?  Should they stop counting at the
-   maximum value and retain it, or should they roll over?  Guidance
-   should explain how rollovers are detected, including multiple
-   occurrences.
+   A Protocol Designer should consider the expected behaviors for
+   counters -- what is a reasonable maximum value for expected usage and
+   whether counters should stop counting at the maximum value and retain
+   it, or should they roll over.  Guidance should explain how rollovers
+   are detected, including multiple occurrences.
 
-   Consider whether multiple management applications will share a
-   counter; if so, then no one management application should be allowed
-   to reset the value to zero since this will impact other applications.
+   A Protocol Designer should consider whether multiple management
+   applications will share a counter.  If so, then no one management
+   application should be allowed to reset the value to zero since this
+   will impact other applications.
 
-   Could events, such as hot-swapping a blade in a chassis, cause
-   discontinuities in counters?  Does this make any difference in
-   evaluating the performance of a protocol?
+   Also, a Protocol Designer should consider whether events, such as
+   hot-swapping a blade in a chassis, may cause discontinuities in
+   counter and whether it does make a difference in evaluating the
+   performance of a protocol.
 
    The protocol specification should clearly define any inherent
    limitations and describe expected behavior when those limits are
@@ -1638,36 +1658,40 @@ Table of Contents
 
 5.7.2.  Monitoring the Device
 
-   Consider whether device performance will be affected by the number of
-   protocol entities being instantiated on the device.  Designers of an
-   Information Model should include information, accessible at runtime,
-   about the maximum number of instances an implementation can support,
-   the current number of instances, and the expected behavior when the
-   current instances exceed the capacity of the implementation or the
-   capacity of the device.
+   Protocol Designers should consider whether device performance will be
+   affected by the number of protocol entities being instantiated on the
+   device.  Designers of an Information Model should include
+   information, accessible at runtime, about the maximum number of
+   instances an implementation can support, the current number of
+   instances, and the expected behavior when the current instances
+   exceed the capacity of the implementation or the capacity of the
+   device.
 
 5.7.3.  Monitoring the Network
 
-   Consider whether network performance will be affected by the number
-   of protocol entities being deployed.
+   Protocol Designers should consider whether network performance will
+   be affected by the number of protocol entities being deployed.
 
-   Consider the capability of determining the operational activity, such
-   as the number of messages in and the messages out, the number of
-   received messages rejected due to format Problems, and the expected
-   behaviors when a malformed message is received.
+   Protocol Designers should consider the capability of determining the
+   operational activity, such as the number of messages in and the
+   messages out, the number of received messages rejected due to format
+   Problems, and the expected behaviors when a malformed message is
+   received.
 
-   What are the principal performance factors that need to be considered
-   when measuring the operational performance of a network built using
-   the protocol?  Is it important to measure setup times, end-to-end
-   connectivity, hop-by-hop connectivity, or network throughput?
+   Protocol Designers should identify what are the principal performance
+   factors that need to be considered when measuring the operational
+   performance of a network built using the protocol and whether it is
+   important to measure setup times, end-to-end connectivity, hop-by-hop
+   connectivity, or network throughput.
 
 5.7.4.  Monitoring the Service
 
-   What are the principal performance factors that need to be considered
-   when measuring the performance of a service using the protocol?  Is
-   it important to measure application-specific throughput, client-
-   server associations, end-to-end application quality, service
-   interruptions, or user experience (UX)?
+   Protocol Designers should consider what are the principal performance
+   factors that need to be considered when measuring the performance of
+   a service using the protocol.  Protocol Designers should assess
+   whether it important to measure application-specific throughput,
+   client-server associations, end-to-end application quality, service
+   interruptions, or user experience (UX).
 
    Monitoring a service should first establish whether it delivers its
    intended function to the user.  For example, monitoring a mail
@@ -1965,7 +1989,7 @@ Table of Contents
               2014, <https://www.rfc-editor.org/info/rfc7258>.
 
    [CHECKLIST]
-              "Operations and Management Review Checklist", 2025,
+              "Operations and Management Review Checklist", 2026,
               <https://github.com/IETF-OPS-DIR/Review-Template/tree/
               main>.
 
@@ -1984,6 +2008,14 @@ Table of Contents
               incident-yang-20, 16 October 2026,
               <https://datatracker.ietf.org/doc/html/draft-ietf-nmop-
               network-incident-yang-20>.
+
+   [I-D.ietf-opsawg-discardmodel]
+              Evans, J., Pylypenko, O., Haas, J., Kadosh, A., and M.
+              Boucadair, "Information and Data Models for Packet Discard
+              Reporting", Work in Progress, Internet-Draft, draft-ietf-
+              opsawg-discardmodel-16, 30 July 2026,
+              <https://datatracker.ietf.org/doc/html/draft-ietf-opsawg-
+              discardmodel-16>.
 
    [I-D.ietf-quic-qlog-main-schema]
               Marx, R., Niccolini, L., Seemann, M., and L. Pardue,
@@ -2009,11 +2041,11 @@ Table of Contents
               opsawg-security-operations-02>.
 
    [IETF-HACKATHONS]
-              IETF, "IETF Hackathons", 1 May 2025,
+              IETF, "IETF Hackathons", 2026,
               <https://www.ietf.org/meeting/hackathons/>.
 
    [IETF-OPS-Dir]
-              "Ops Directorate (opsdir)", 2025,
+              "Ops Directorate (opsdir)", 2026,
               <https://datatracker.ietf.org/group/opsdir/about/>.
 
    [NEMOPS]   Hardaker, W. and D. Dhody, "Report from the IAB Workshop
@@ -2317,7 +2349,7 @@ Table of Contents
               DOI 10.17487/RFC10014, June 2026,
               <https://www.rfc-editor.org/rfc/rfc10014>.
 
-   [SECOPS]   "NICCS Glossary", August 2025,
+   [SECOPS]   "NICCS Glossary", 2026,
               <https://niccs.cisa.gov/resources/glossary>.
 
 Appendix A.  Operational Considerations Checklist
