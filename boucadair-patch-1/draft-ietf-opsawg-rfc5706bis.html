@@ -1685,58 +1685,58 @@ The broader concept of "operations and management" that is the
 <p id="section-3.1-4">Where an "Operational Considerations" section is included, it can discuss
    the topics in this document that are relevant to the protocol and its
    intended environment. The section need not address every topic or explain
-   every inapplicable item. Additional relevant topics may also be included.
-   For convenience, a checklist is provided in <a href="#sec-checklist" class="auto internal xref">Appendix A</a> to provides prompts for authors
-   and WGs for guidance.<a href="#section-3.1-4" class="pilcrow">¶</a></p>
-<p id="section-3.1-5">What such a section contains depends on the case:<a href="#section-3.1-5" class="pilcrow">¶</a></p>
+   every inapplicable item. Additional relevant topics may also be included.<a href="#section-3.1-4" class="pilcrow">¶</a></p>
+<p id="section-3.1-5">For convenience, a checklist is provided in <a href="#sec-checklist" class="auto internal xref">Appendix A</a> to provides prompts for authors
+   and WGs for guidance.<a href="#section-3.1-5" class="pilcrow">¶</a></p>
+<p id="section-3.1-6">What such a section contains depends on the case:<a href="#section-3.1-6" class="pilcrow">¶</a></p>
 <ul class="normal">
-<li class="normal" id="section-3.1-6.1">
-            <p id="section-3.1-6.1.1">Where a New Protocol or Protocol Extension raises operational and
+<li class="normal" id="section-3.1-7.1">
+            <p id="section-3.1-7.1.1">Where a New Protocol or Protocol Extension raises operational and
 manageability considerations, authors can document relevant topics
-in the section or elsewhere in the specification.<a href="#section-3.1-6.1.1" class="pilcrow">¶</a></p>
+in the section or elsewhere in the specification.<a href="#section-3.1-7.1.1" class="pilcrow">¶</a></p>
 </li>
-          <li class="normal" id="section-3.1-6.2">
-            <p id="section-3.1-6.2.1">Authors may explain why a topic is not relevant when doing so helps
-readers understand a design choice or an otherwise plausible concern.<a href="#section-3.1-6.2.1" class="pilcrow">¶</a></p>
+          <li class="normal" id="section-3.1-7.2">
+            <p id="section-3.1-7.2.1">Authors may explain why a topic is not relevant when doing so helps
+readers understand a design choice or an otherwise plausible concern.<a href="#section-3.1-7.2.1" class="pilcrow">¶</a></p>
 </li>
-          <li class="normal" id="section-3.1-6.3">
-            <p id="section-3.1-6.3.1">Where the considerations are already described in other parts of the
+          <li class="normal" id="section-3.1-7.3">
+            <p id="section-3.1-7.3.1">Where the considerations are already described in other parts of the
 same document, a section can summarize them and point to the relevant
-sections rather than repeat the material.<a href="#section-3.1-6.3.1" class="pilcrow">¶</a></p>
+sections rather than repeat the material.<a href="#section-3.1-7.3.1" class="pilcrow">¶</a></p>
 </li>
-          <li class="normal" id="section-3.1-6.4">
-            <p id="section-3.1-6.4.1">Where supplementary considerations are presented in a separate
+          <li class="normal" id="section-3.1-7.4">
+            <p id="section-3.1-7.4.1">Where supplementary considerations are presented in a separate
 document, a section can provide a short overview and a reference
 classified according to whether the other document is necessary to
 understand or implement the specification, as described in
-<a href="#sec-this-doc" class="auto internal xref">Section 1.1</a>.<a href="#section-3.1-6.4.1" class="pilcrow">¶</a></p>
+<a href="#sec-this-doc" class="auto internal xref">Section 1.1</a>.<a href="#section-3.1-7.4.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
-<p id="section-3.1-7">Data Models (e.g., YANG) and other schema artifacts (JSON Schema, YAML,
+<p id="section-3.1-8">Data Models (e.g., YANG) and other schema artifacts (JSON Schema, YAML,
   CDDL, etc.) may be consumed separately from the RFCs that specify them.
   Authors are encouraged to document operational aspects in the artifact
   descriptions where appropriate. A dedicated section, if used, can provide
   a brief overview and point to that material without duplicating it. Merely
-  including a schema artifact does not imply a need for a separate section.<a href="#section-3.1-7" class="pilcrow">¶</a></p>
-<p id="section-3.1-8">For example:<a href="#section-3.1-8" class="pilcrow">¶</a></p>
+  including a schema artifact does not imply a need for a separate section.<a href="#section-3.1-8" class="pilcrow">¶</a></p>
+<p id="section-3.1-9">For example:<a href="#section-3.1-9" class="pilcrow">¶</a></p>
 <ul class="normal ulEmpty">
-<li class="normal ulEmpty" id="section-3.1-9.1">
-            <p id="section-3.1-9.1.1">Readers may refer to the following non-exhaustive list for examples of specifications, covering various areas,
+<li class="normal ulEmpty" id="section-3.1-10.1">
+            <p id="section-3.1-10.1.1">Readers may refer to the following non-exhaustive list for examples of specifications, covering various areas,
 with adequate documentation of operational considerations, including manageability: <span>[<a href="#RFC9953" class="cite xref">RFC9953</a>]</span>,
 <span>[<a href="#I-D.ietf-suit-mti" class="cite xref">I-D.ietf-suit-mti</a>]</span>, <span>[<a href="#RFC9937" class="cite xref">RFC9937</a>]</span>, <span>[<a href="#RFC7574" class="cite xref">RFC7574</a>]</span>, <span>[<a href="#RFC9877" class="cite xref">RFC9877</a>]</span>, and <span>[<a href="#RFC9552" class="cite xref">RFC9552</a>]</span>.
 Given the various available transport alternatives, <span>[<a href="#RFC9953" class="cite xref">RFC9953</a>]</span> discusses co-existence with
 those and clarifies some key deployment aspects such as redirection, forwarding loop prevention, and error handling.
 Also, <span>[<a href="#I-D.ietf-ippm-ioam-integrity-yang" class="cite xref">I-D.ietf-ippm-ioam-integrity-yang</a>]</span> is an example of a document that follows
-the above guidance by documenting operational aspects as part of the YANG module itself.<a href="#section-3.1-9.1.1" class="pilcrow">¶</a></p>
+the above guidance by documenting operational aspects as part of the YANG module itself.<a href="#section-3.1-10.1.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
-<p id="section-3.1-10">For architecture documents, a dedicated "Operational Considerations"
+<p id="section-3.1-11">For architecture documents, a dedicated "Operational Considerations"
   section may be useful when the architecture introduces operational
   assumptions or requirements for downstream protocol designs. If included,
   it can focus on the intended deployment environment, operational
   assumptions, impacts on existing practices, and high-level requirements.
   It need not detail configuration parameters or management interfaces
-  unless those are integral to the architecture.<a href="#section-3.1-10" class="pilcrow">¶</a></p>
+  unless those are integral to the architecture.<a href="#section-3.1-11" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-placement-sec">
