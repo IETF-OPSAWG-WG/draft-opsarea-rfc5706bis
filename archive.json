@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-06T04:39:37.581621+00:00",
+  "timestamp": "2026-12-08T08:53:21.018349+00:00",
   "repo": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
   "labels": [
     {
@@ -20017,24 +20017,26 @@
       "id": "PR_kwDOOWPBqs8AAAABUYh4ZA",
       "title": "Address other last call feedback",
       "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/276",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "xorrkaz",
       "authorAssociation": "MEMBER",
       "assignees": [],
       "labels": [],
       "body": "(edited by Med): see [DIFF](https://author-tools.ietf.org/api/iddiff?url_1=https://IETF-OPSAWG-WG.github.io/draft-opsarea-rfc5706bis/draft-ietf-opsawg-rfc5706bis.txt&url_2=https://IETF-OPSAWG-WG.github.io/draft-opsarea-rfc5706bis/address-other-last-call-feedback/draft-ietf-opsawg-rfc5706bis.txt) for convenience",
       "createdAt": "2026-12-05T12:31:28Z",
-      "updatedAt": "2026-12-05T19:54:01Z",
+      "updatedAt": "2026-12-07T08:48:20Z",
       "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
       "baseRefName": "main",
       "baseRefOid": "2a1c6b294c6ddc68eeec6f18f565dbf6f9e7d690",
       "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
       "headRefName": "address-other-last-call-feedback",
-      "headRefOid": "e64390d2ac6097b67edf9133fc78c091c2d28b29",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "headRefOid": "7dd4ec9ee42da982168143178b9b8f5cd21bc859",
+      "closedAt": "2026-12-07T08:48:17Z",
+      "mergedAt": "2026-12-07T08:48:17Z",
+      "mergedBy": "xorrkaz",
+      "mergeCommit": {
+        "oid": "a79a720528dedcb55f403eb33e0a9266a5e53b83"
+      },
       "comments": [],
       "reviews": [
         {
@@ -20178,6 +20180,85 @@
               "updatedAt": "2026-12-05T19:53:06Z"
             }
           ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcjIziw",
+          "commit": {
+            "abbreviatedOid": "53bcea4"
+          },
+          "author": "xorrkaz",
+          "authorAssociation": "MEMBER",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-06T13:23:23Z",
+          "updatedAt": "2026-12-06T13:23:24Z",
+          "comments": [
+            {
+              "originalPosition": 415,
+              "body": "Done with some slight re-wording",
+              "createdAt": "2026-12-06T13:23:24Z",
+              "updatedAt": "2026-12-06T13:23:24Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcjNO7g",
+          "commit": {
+            "abbreviatedOid": "53bcea4"
+          },
+          "author": "xorrkaz",
+          "authorAssociation": "MEMBER",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-06T13:33:51Z",
+          "updatedAt": "2026-12-06T13:33:51Z",
+          "comments": [
+            {
+              "originalPosition": 336,
+              "body": "Sure.  I like it.  Keeps the same sentiment.",
+              "createdAt": "2026-12-06T13:33:51Z",
+              "updatedAt": "2026-12-06T13:33:51Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcjQ3Rg",
+          "commit": {
+            "abbreviatedOid": "7dd4ec9"
+          },
+          "author": "boucadair",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-06T13:42:22Z",
+          "updatedAt": "2026-12-06T13:42:22Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcj3g-A",
+          "commit": {
+            "abbreviatedOid": "7dd4ec9"
+          },
+          "author": "cpignata",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-06T15:48:32Z",
+          "updatedAt": "2026-12-06T15:48:32Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABclDFhg",
+          "commit": {
+            "abbreviatedOid": "7dd4ec9"
+          },
+          "author": "sbarguil",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-06T20:00:53Z",
+          "updatedAt": "2026-12-06T20:00:53Z",
+          "comments": []
         }
       ]
     },
@@ -20219,6 +20300,136 @@
           "body": "",
           "createdAt": "2026-12-05T19:13:49Z",
           "updatedAt": "2026-12-05T19:13:49Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "id": "PR_kwDOOWPBqs8AAAABUv5EDA",
+      "title": "Some fixes based on Joe's branch",
+      "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/278",
+      "state": "MERGED",
+      "author": "boucadair",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Went through the full doc: nits, consistency, readability, etc.",
+      "createdAt": "2026-12-07T08:07:07Z",
+      "updatedAt": "2026-12-07T10:17:00Z",
+      "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "baseRefName": "main",
+      "baseRefOid": "a79a720528dedcb55f403eb33e0a9266a5e53b83",
+      "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "headRefName": "boucadair-patch-1",
+      "headRefOid": "2eb70daf3737b0a83841e781d979f6d3081a4223",
+      "closedAt": "2026-12-07T10:16:58Z",
+      "mergedAt": "2026-12-07T10:16:58Z",
+      "mergedBy": "xorrkaz",
+      "mergeCommit": {
+        "oid": "7c79a9ff807b3e558bf60186dc0cc6960b58145e"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcqL_uw",
+          "commit": {
+            "abbreviatedOid": "2eb70da"
+          },
+          "author": "xorrkaz",
+          "authorAssociation": "MEMBER",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-07T09:00:18Z",
+          "updatedAt": "2026-12-07T09:00:18Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcq8FvQ",
+          "commit": {
+            "abbreviatedOid": "2eb70da"
+          },
+          "author": "bclaise",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-07T09:56:50Z",
+          "updatedAt": "2026-12-07T09:56:50Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "id": "PR_kwDOOWPBqs8AAAABUxZ55A",
+      "title": "Fix typos and BCP 188 reference",
+      "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/279",
+      "state": "MERGED",
+      "author": "bclaise",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "- Pervasive monitoring reference: BCP88 -> BCP188 (RFC 7258)\n- Editorial\n",
+      "createdAt": "2026-12-07T09:53:26Z",
+      "updatedAt": "2026-12-07T10:22:57Z",
+      "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "baseRefName": "main",
+      "baseRefOid": "d025c609497e5ae618044499f5f59297a7e56694",
+      "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "headRefName": "typo-fixes",
+      "headRefOid": "15fded1ef96edee6a0df3c5b24752ecf8c29df29",
+      "closedAt": "2026-12-07T10:22:54Z",
+      "mergedAt": "2026-12-07T10:22:54Z",
+      "mergedBy": "xorrkaz",
+      "mergeCommit": {
+        "oid": "53a3bfbf3ab10484137503fbaaa939f71a8df6f3"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcq7g8Q",
+          "commit": {
+            "abbreviatedOid": "7138949"
+          },
+          "author": "boucadair",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-07T09:56:13Z",
+          "updatedAt": "2026-12-07T09:56:46Z",
+          "comments": [
+            {
+              "originalPosition": 49,
+              "body": "```suggestion\n   must consider the implications that such functions may have on New Protocols\n```",
+              "createdAt": "2026-12-07T09:56:13Z",
+              "updatedAt": "2026-12-07T09:56:46Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcrCIQQ",
+          "commit": {
+            "abbreviatedOid": "258a825"
+          },
+          "author": "boucadair",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "As this touches some text also edited in #278, make sure when merging this PR that changes made in #278 are not reverted. Thanks.",
+          "createdAt": "2026-12-07T10:03:37Z",
+          "updatedAt": "2026-12-07T10:03:37Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABcrNtZw",
+          "commit": {
+            "abbreviatedOid": "258a825"
+          },
+          "author": "xorrkaz",
+          "authorAssociation": "MEMBER",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-07T10:16:41Z",
+          "updatedAt": "2026-12-07T10:16:41Z",
           "comments": []
         }
       ]
