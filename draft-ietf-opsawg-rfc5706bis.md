@@ -375,7 +375,7 @@ contributor:
 
    Operational and management questions are most useful when considered early in protocol design, while design choices remain open. In early Internet-Draft revisions, it may be helpful to identify relevant questions and assumptions in an "Operational Considerations" section that can be subsequently removed if no longer needed.
 
-An "Operational Considerations" section, if included, should discuss the topics from this document that apply to the New Protocol or Protocol 
+An "Operational Considerations" section, if included, should discuss the topics from this document that apply to the New Protocol or Protocol
    Extension and its intended environment. The section need not address every topic or explain every inapplicable item.
 
    For convenience, a checklist is provided in {{sec-checklist}} to provides prompts for authors
