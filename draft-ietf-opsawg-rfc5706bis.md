@@ -369,27 +369,14 @@ contributor:
 
 ## "Operational Considerations" Section {#sec-oper-manag-considerations}
 
-   Authors are encouraged to consider the operational and management aspects
-   of a New Protocol or Protocol Extension. A dedicated "Operational
-   Considerations" section can be useful when it provides a clear place to
-   summarize relevant findings or point to material elsewhere in the
-   specification.
+   Authors must consider the operational and management aspects of deploying and using a New Protocol or Protocol Extension. A dedicated "Operational Considerations" section can be useful when it provides a clear place to summarize relevant findings or point to material elsewhere in the specification.
 
-   Authors are encouraged to evaluate the operational
-   ({{sec-oper-consid}}) and manageability ({{sec-mgmt-consid}}) aspects of a
-   New Protocol or Protocol Extension. When the resulting information is
-   useful to readers, it can be documented in an "Operational Considerations"
-   section or in other appropriate parts of the specification. A concise
-   section may summarize and point to existing material rather than repeat it.
+   After evaluating the operational ({{sec-oper-consid}}) and manageability ({{sec-mgmt-consid}}) aspects of a New Protocol or Protocol Extension, authors should document any relevant, non-obvious considerations in an "Operational Considerations" section to aid deployment and operation. A concise section may summarize and point to existing material rather than repeat it.
 
-   Operational and manageability questions are most useful when considered
-   early in protocol design, while design choices remain open. Early
-   Internet-Draft revisions can identify relevant questions and assumptions.
+   Operational and management questions are most useful when considered early in protocol design, while design choices remain open. In early Internet-Draft revisions, it may be helpful to identify relevant questions and assumptions in an "Operational Considerations" section that can be subsequently removed if no longer needed.
 
-   Where an "Operational Considerations" section is included, it can discuss
-   the topics in this document that are relevant to the protocol and its
-   intended environment. The section need not address every topic or explain
-   every inapplicable item. Additional relevant topics may also be included.
+An "Operational Considerations" section, if included, should discuss the topics from this document that apply to the New Protocol or Protocol
+   Extension and its intended environment. The section need not address every topic or explain every inapplicable item.
 
    For convenience, a checklist is provided in {{sec-checklist}} to provides prompts for authors
    and WGs for guidance.
@@ -1828,7 +1815,7 @@ The Area Director (AD) championing the update:
 : Med Boucadair, who initiated and championed the effort to refresh RFC 5706, 15 years after its publication, building on an idea originally suggested by Carlos Pignataro.
 
 Reviewers of this document, in roughly chronological order:
-: Mahesh Jethanandani, Chongfeng Xie, Alvaro Retana, Michael P., Scott Hollenbeck, Ron Bonica, Italo Busi, Brian Trammell, Aijun Wang, Richard Shockey, Tina Tsou, Lars Eggert, Joel Halpern, Johan Stenstam, Dave Thaler, Harald Alvestrand, Greg Mirsky, Marco Tiloca, Jacqueline McCall, Tim Winters, Eliot Lear, Giuseppe Fioccola, Bo Wu, Qin Wu, Saumya Dikshit, and Paul Aitken.
+: Mahesh Jethanandani, Chongfeng Xie, Alvaro Retana, Michael P., Scott Hollenbeck, Ron Bonica, Italo Busi, Brian Trammell, Aijun Wang, Richard Shockey, Tina Tsou, Lars Eggert, Joel Halpern, Johan Stenstam, Dave Thaler, Harald Alvestrand, Greg Mirsky, Marco Tiloca, Jacqueline McCall, Tim Winters, Eliot Lear, Giuseppe Fioccola, Bo Wu, Qin Wu, Saumya Dikshit, Paul Aitken, and Rob Wilton.
 
 The document shepherd who has gone beyond normal shepherding duties to improve this document:
 : Alvaro Retana
