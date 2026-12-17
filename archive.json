@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-08T08:53:21.018349+00:00",
+  "timestamp": "2026-12-17T03:46:01.026255+00:00",
   "repo": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
   "labels": [
     {
@@ -20431,6 +20431,165 @@
           "createdAt": "2026-12-07T10:16:41Z",
           "updatedAt": "2026-12-07T10:16:41Z",
           "comments": []
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "id": "PR_kwDOOWPBqs8AAAABXNvD8w",
+      "title": "refactor: Strengthen some of the text in Section 3.1",
+      "url": "https://github.com/IETF-OPSAWG-WG/draft-opsarea-rfc5706bis/pull/280",
+      "state": "OPEN",
+      "author": "xorrkaz",
+      "authorAssociation": "MEMBER",
+      "assignees": [],
+      "labels": [],
+      "body": "Hint more strongly that an Ops Consideration section is important and \nvaluable, but provide a means to exclude it if not needed.  This text \nmainly came from ChatGPT via Rob Wilton's prompting.\n\nI adjusted Rob's text a bit to be less permissive of excluding the section without losing Rob' meaning (I think).",
+      "createdAt": "2026-12-15T21:37:21Z",
+      "updatedAt": "2026-12-16T13:31:35Z",
+      "baseRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "baseRefName": "main",
+      "baseRefOid": "53a3bfbf3ab10484137503fbaaa939f71a8df6f3",
+      "headRepository": "IETF-OPSAWG-WG/draft-opsarea-rfc5706bis",
+      "headRefName": "text-from-rob-wilton",
+      "headRefOid": "f96bf114b84ba843c6f8cf4a006b77904ef0bbe8",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe0aKiQ",
+          "commit": {
+            "abbreviatedOid": "01231cb"
+          },
+          "author": "sbarguil",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-16T01:14:16Z",
+          "updatedAt": "2026-12-16T01:14:16Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe0bzrQ",
+          "commit": {
+            "abbreviatedOid": "01231cb"
+          },
+          "author": "sbarguil",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-16T01:17:23Z",
+          "updatedAt": "2026-12-16T01:17:39Z",
+          "comments": [
+            {
+              "originalPosition": 31,
+              "body": "```suggestion\nAn \"Operational Considerations\" section, if included, should discuss the topics from this document that apply to the New Protocol or Protocol \n```",
+              "createdAt": "2026-12-16T01:17:23Z",
+              "updatedAt": "2026-12-16T01:17:39Z"
+            },
+            {
+              "originalPosition": 32,
+              "body": "```suggestion\n   Extension and its intended environment. It need not address every topic.\n```",
+              "createdAt": "2026-12-16T01:17:27Z",
+              "updatedAt": "2026-12-16T01:17:39Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe6zz8w",
+          "commit": {
+            "abbreviatedOid": "01231cb"
+          },
+          "author": "bclaise",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-16T11:09:17Z",
+          "updatedAt": "2026-12-16T11:09:18Z",
+          "comments": [
+            {
+              "originalPosition": 31,
+              "body": "I like Samier's text, as I had a small issue with \"it can discuss\"",
+              "createdAt": "2026-12-16T11:09:17Z",
+              "updatedAt": "2026-12-16T11:09:18Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe60gkg",
+          "commit": {
+            "abbreviatedOid": "01231cb"
+          },
+          "author": "bclaise",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-16T11:10:06Z",
+          "updatedAt": "2026-12-16T11:10:06Z",
+          "comments": [
+            {
+              "originalPosition": 32,
+              "body": "not strong view on this one, both are fine.",
+              "createdAt": "2026-12-16T11:10:06Z",
+              "updatedAt": "2026-12-16T11:10:07Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe60rng",
+          "commit": {
+            "abbreviatedOid": "01231cb"
+          },
+          "author": "bclaise",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-16T11:10:19Z",
+          "updatedAt": "2026-12-16T11:10:19Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe88yZQ",
+          "commit": {
+            "abbreviatedOid": "5ad4124"
+          },
+          "author": "github-actions",
+          "authorAssociation": "CONTRIBUTOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-16T13:29:20Z",
+          "updatedAt": "2026-12-16T13:29:21Z",
+          "comments": [
+            {
+              "originalPosition": 31,
+              "body": "````suggestion\nAn \"Operational Considerations\" section, if included, should discuss the topics from this document that apply to the New Protocol or Protocol\n````",
+              "createdAt": "2026-12-16T13:29:20Z",
+              "updatedAt": "2026-12-16T13:29:21Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOOWPBqs8AAAABe89mDQ",
+          "commit": {
+            "abbreviatedOid": "5ad4124"
+          },
+          "author": "xorrkaz",
+          "authorAssociation": "MEMBER",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-16T13:30:09Z",
+          "updatedAt": "2026-12-16T13:30:09Z",
+          "comments": [
+            {
+              "originalPosition": 32,
+              "body": "I like the existing text more.  I think it clarifies we're talking about the section.",
+              "createdAt": "2026-12-16T13:30:09Z",
+              "updatedAt": "2026-12-16T13:30:09Z"
+            }
+          ]
         }
       ]
     }
